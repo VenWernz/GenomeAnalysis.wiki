@@ -41,8 +41,8 @@ Final deadline for have finished running all the software so that one can start 
 _store the data? (You might not know that in advance, but pay attention to this as you_
 _work and manage your available space!)_
 
-During this project I will be working with sequence data,
+During this project I will be working with sequencing data,
 
 * _How will you organize your data? (see “Project Organization”)_
 
-Answer here...
+Make sure to keep metadata, to keep information about the data. The metadata will be obtained from the original article and from public databases. Data and code will be separated. The data files will have unique and informative names whiles the RAW data will have their original name. Folders will be named by numbers so that they will appear in a numerically organised order. Big data files will be compressed with limited amount of storage resources in mind.
