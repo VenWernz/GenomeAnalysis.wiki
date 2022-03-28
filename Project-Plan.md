@@ -14,8 +14,11 @@ In order to answer these questions I will perform:
 4) Structural and functional annotation with Prokka
 5) Synteny comparison with a closely related genome with Nucleotide BLAST
 6) Differential expression analysis:
+
 A: Alignment with BWA
+
 B: Analysis with Htseq
+
 C: Plotting with Deseq2
 
 There are some time bottlenecks - analyses that take longer computer time. These are using Canu (4.5h) for the DNA assembly and using Htseq (2-7h) for the differential expression since my aim is to work with paired-end reads.
@@ -25,13 +28,20 @@ There are some time bottlenecks - analyses that take longer computer time. These
 _when you should have finished certain analyses? When do you need to have finished_
 _running all the softwares so you can start to analyze the data?_
 
-Answer here...
+Time frame for project:
+Final deadline for have finished running all the software so that one can start to analyse the data is 13/5. 
+## Checkpoints
+19/4 Genome assembly + Genome annotation
+
+27/4 Comparative genomics
+
+11/5 RNA mapping
 
 * _What types of data will you be handling? How much space do you need in order to_
 _store the data? (You might not know that in advance, but pay attention to this as you_
 _work and manage your available space!)_
 
-Answer here...
+During this project I will be working with sequence data,
 
 * _How will you organize your data? (see “Project Organization”)_
 
