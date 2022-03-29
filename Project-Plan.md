@@ -7,13 +7,23 @@ One gram-positive bacterium that is one of the most frequent causes to bloodstre
 _which order? Which softwares will you use? Are there any time bottlenecks? If so,_
 _can you identify any analyses that will require longer times?_
 
-In order to answer these questions I will perform:  
-1) Pre-processing with Trimmomatic
-2) Genome assembly with Canu (PacBio)
-3) Assembly quality evaluation with Quast
-4) Structural and functional annotation with Prokka
-5) Synteny comparison with a closely related genome with Nucleotide BLAST
-6) Differential expression analysis:
+In order to answer these questions I will perform (in this order):  
+1) **Genome assembly with _Canu_** (PacBio) 
+- Trimming is done in Canu (DNA-reads) - long reads
+2) **Check untrimmed Illumina reads with _FASTQC_**
+3) **Pre-processing with _Trimmomatic_**
+- Input: Illumina (DNA-reads) - short reads
+4) **Check trimmed illumination reads with _FASTQC_**
+- Output: HTML file I can check the quality in
+5) **Assembly quality evaluation with _Quast_**
+- Input: FASTA file from Canu
+- Output: Quality evaluation
+6) **Structural and functional annotation with _Prokka_**
+- Input: FASTA file from Canu
+- Output: 
+7) **Synteny comparison with a closely related genome with _Nucleotide BLAST_**
+- Input: FASTA file from Canu
+8) Differential expression analysis:
 
 A: Alignment with BWA
 
@@ -29,7 +39,7 @@ _when you should have finished certain analyses? When do you need to have finish
 _running all the softwares so you can start to analyze the data?_
 
 Time frame for project:
-Final deadline for have finished running all the software so that one can start to analyse the data is 13/5. 
+Final deadline for have finished running all the software so that I can start to analyse the data is 11/5. 
 ## Checkpoints
 19/4 Genome assembly + Genome annotation
 
@@ -41,7 +51,7 @@ Final deadline for have finished running all the software so that one can start 
 _store the data? (You might not know that in advance, but pay attention to this as you_
 _work and manage your available space!)_
 
-During this project I will be working with sequencing data,
+During this project I will be working with sequencing data, DNA and RNA.
 
 * _How will you organize your data? (see “Project Organization”)_
 
