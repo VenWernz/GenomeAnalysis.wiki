@@ -42,11 +42,11 @@ A: **Alignment with _BWA_** (paired-end reads) ~30min
 - Output: SAM (text file format)
 
 B: **Convert SAM files to BAM files using _Samtools_**
-- Input: SAM
+- Input: SAM - output from BWA
 - Output: BAM
 
 C: **Analysis with _Htseq_** (paired-end reads) ~2-7h
-- Input: BAM - output from BWA
+- Input: BAM - output from Samtools
 - Output: Genome count files
 
 D: **Check for regulations of genes in R with _Deseq2_** ~unknown
@@ -56,7 +56,7 @@ D: **Check for regulations of genes in R with _Deseq2_** ~unknown
 
 E: **Plotting in R**
 - Plot (fold change)
-- Input: Table of up- and down regulation of genes - Output from Deseq2
+- Input: Table of up- and down regulation of genes - output from Deseq2
 - Output: Plot of fold change of the up- and down regulated genes
 
 There are some time bottlenecks - analyses that take longer computer time. These are using Canu (4.5h) for the DNA assembly and using Htseq (2-7h) for the differential expression since my aim is to work with paired-end reads.
