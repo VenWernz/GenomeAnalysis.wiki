@@ -90,8 +90,6 @@ Make sure to keep metadata, to keep information about the data. The metadata wil
 ## Flowchart analysis
 ### PacBio
 <img width="768" alt="Screenshot 2022-03-29 at 13 47 03" src="https://user-images.githubusercontent.com/98101586/160604614-18c3e25a-c232-4547-a410-9dc70638870c.png">
+
 ### Illumina
 <img width="768" alt="Screenshot 2022-03-29 at 14 07 05" src="https://user-images.githubusercontent.com/98101586/160607675-f3ced83a-20f0-4915-a9bf-d5b6f0706643.png">
-
-
-ln -s /proj/genomeanalysis2022/Genome_Analysis/1_Zhang_2017 1_Zhang_2017
