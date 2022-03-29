@@ -30,8 +30,8 @@ In order to answer these questions I will perform (in this order):
 7) **Synteny comparison with a closely related genome with _Nucleotide BLAST_** ~unknown
 - Input: DNA - FASTA file (contigs.fasta) - output from Canu **+** reference genome from NCBI
 - Output: BLAST output file
-- Visualisation in ACT
-- Input: BLAST output file
+**Visualisation in _ACT_**
+- Input: BLAST output file - output from nBLAST
 - Output: Visualisation of the synteny
 8) Differential expression analysis:
 
