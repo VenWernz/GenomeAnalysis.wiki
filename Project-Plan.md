@@ -88,6 +88,7 @@ During this project I will be working with sequencing data, DNA and RNA.
 Make sure to keep metadata, to keep information about the data. The metadata will be obtained from the original article and from public databases. Data and code will be separated. The data files will have unique and informative names whiles the RAW data will have their original name. Folders will be named by numbers so that they will appear in a numerically organised order. Big data files will be compressed with limited amount of storage resources in mind.
 
 ## Flowchart analysis
-<img width="898" alt="Screenshot 2022-03-29 at 10 15 43" src="https://user-images.githubusercontent.com/98101586/160565892-7237f38d-ee43-4058-a572-b0e37125a242.png">
+### PacBio
+<img width="768" alt="Screenshot 2022-03-29 at 13 47 03" src="https://user-images.githubusercontent.com/98101586/160604614-18c3e25a-c232-4547-a410-9dc70638870c.png">
 
 ln -s /proj/genomeanalysis2022/Genome_Analysis/1_Zhang_2017 1_Zhang_2017
