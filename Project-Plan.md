@@ -42,8 +42,8 @@ A: **Alignment with _BWA_** (paired-end reads) ~30min
 - Output: SAM (text file format)
 
 B: **Convert SAM files to BAM files using _Samtools_**
-Input: SAM
-Output: BAM
+- Input: SAM
+- Output: BAM
 
 C: **Analysis with _Htseq_** (paired-end reads) ~2-7h
 - Input: BAM - output from BWA
