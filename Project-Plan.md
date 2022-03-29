@@ -11,38 +11,48 @@ In order to answer these questions I will perform (in this order):
 1) **Genome assembly with _Canu_** (PacBio) ~4.5h
 - Trimming is done in Canu (DNA-reads) - long reads
 - Input: DNA - FASTA file (PacBio)
-- Output: DNA - FASTA file (contigs.fasta)
+- Output: DNA - FASTA files (contigs.fasta, )
 2) **Check untrimmed Illumina reads with _FASTQC_** ~unknown
 - Input: DNA - FASTAQ file (Illumina)
-- Output:
+- Output: HTML file with quality control
 3) **Pre-processing with _Trimmomatic_** ~50min/file
-- Input: DNA - FASTAQ file (Illumina) - short reads
-- Output:
+- Input: DNA - FASTAQ file (Illumina) - short reads 
+- Output: DNA - FASTAQ file
 4) **Check trimmed illumination reads with _FASTQC_** ~unknown
 - Input: DNA - FASTAQ file (Illumina) - output from _Trimmomatic_ 
-- Output: HTML file I can check the quality in
+- Output: HTML file with quality control
 5) **Assembly quality evaluation with _Quast_** < 15min
 - Input: DNA - FASTA file (contigs.fasta) - output from Canu
 - Output: Text file (report.txt) - Quality evaluation report
 6) **Structural and functional annotation with _Prokka_** < 5min
-- Input: DNA - FASTA file - output from Canu
-- Output: 
+- Input: DNA - FASTA file (contains.fasta) - output from Canu
+- Output: Annotated FASTA file
 7) **Synteny comparison with a closely related genome with _Nucleotide BLAST_** ~unknown
-- Input: DNA - FASTA file - output from Canu
-- Output: 
+- Input: DNA - FASTA file (contains.fasta) - output from Canu + reference genome from NCBI
+- Output: BLAST output file
+- Visualisation in ACT
+- Input: BLAST output file
+- Output: Visualisation of the synteny
 8) Differential expression analysis:
 
 A: **Alignment with _BWA_** (paired-end reads) ~30min
-- Input:
-- Output:
+- Input 1: DNA - Annotated FASTA file - output from Prokka + RNA-Seq_BH 
+- Input 2: DNA - Annotated FASTA file - output from Prokka + RNA-Seq_Serum
+- Output: SAM (text file format)
+
+- Convert SAM files to BAM files using Samtools
+Input: SAM
+Output: BAM
 
 B: **Analysis with _Htseq_** (paired-end reads) ~2-7h
-- Input:
-- Output:
+- Input: BAM - output from BWA
+- Output: Genome count files
 
-C: **Plotting with _Deseq2_** ~unknown
-- Input:
-- Output: 
+C: **Check for regulations of genes and plotting in R with _Deseq2_** ~unknown
+- Input: Genome count files - output from Htseq
+- Output: Up- and down regulation of genes 
+Plotting in R
+- Plot (fold change)
 
 There are some time bottlenecks - analyses that take longer computer time. These are using Canu (4.5h) for the DNA assembly and using Htseq (2-7h) for the differential expression since my aim is to work with paired-end reads.
 
