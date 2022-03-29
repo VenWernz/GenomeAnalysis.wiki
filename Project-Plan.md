@@ -10,7 +10,7 @@ _can you identify any analyses that will require longer times?_
 In order to answer these questions I will perform (in this order):  
 1) **Genome assembly with _Canu_** (PacBio) ~4.5h
 - Trimming is done in Canu (DNA-reads) - long reads
-- Input:
+- Input: DNA - FASTA file 
 - Output:
 2) **Check untrimmed Illumina reads with _FASTQC_** ~unknown
 - Input:
