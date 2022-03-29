@@ -90,3 +90,4 @@ Make sure to keep metadata, to keep information about the data. The metadata wil
 ## Flowchart analysis
 <img width="898" alt="Screenshot 2022-03-29 at 10 15 43" src="https://user-images.githubusercontent.com/98101586/160565892-7237f38d-ee43-4058-a572-b0e37125a242.png">
 
+ln -s /proj/genomeanalysis2022/Genome_Analysis/1_Zhang_2017 1_Zhang_2017
