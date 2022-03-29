@@ -10,25 +10,25 @@ _can you identify any analyses that will require longer times?_
 In order to answer these questions I will perform (in this order):  
 1) **Genome assembly with _Canu_** (PacBio) ~4.5h
 - Trimming is done in Canu (DNA-reads) - long reads
-- Input: DNA - FASTA file 
+- Input: DNA - FASTA file (PacBio)
 - Output:
 2) **Check untrimmed Illumina reads with _FASTQC_** ~unknown
-- Input:
+- Input: DNA - FASTAQ file (Illumina)
 - Output:
 3) **Pre-processing with _Trimmomatic_** ~50min/file
-- Input: Illumina (DNA-reads) - short reads
+- Input: DNA - FASTAQ file (Illumina) - short reads
 - Output:
 4) **Check trimmed illumination reads with _FASTQC_** ~unknown
-- Input:
+- Input: DNA - FASTAQ file (Illumina) - output from _Trimmomatic_ 
 - Output: HTML file I can check the quality in
 5) **Assembly quality evaluation with _Quast_** < 15min
-- Input: FASTA file from Canu
-- Output: Quality evaluation
+- Input: DNA - FASTA file (contigs.fasta) - output from Canu
+- Output: Quality evaluation report
 6) **Structural and functional annotation with _Prokka_** < 5min
-- Input: FASTA file from Canu
+- Input: DNA - FASTA file - output from Canu
 - Output: 
 7) **Synteny comparison with a closely related genome with _Nucleotide BLAST_** ~unknown
-- Input: FASTA file from Canu
+- Input: DNA - FASTA file - output from Canu
 - Output: 
 8) Differential expression analysis:
 
