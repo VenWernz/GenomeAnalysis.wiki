@@ -9,3 +9,10 @@ Allocate a slurm job allocation (connecting to a working node).
 salloc -A uppmax2022-2-5 -M snowy -p core -n 2 -t 00:00:00
 --reservation=<code>
 ```
+Commit and push to GitHub.
+```
+git add --all
+git status 
+git commit -m "<Add comment here>"
+git push origin main
+```
