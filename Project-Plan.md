@@ -8,28 +8,28 @@ _which order? Which softwares will you use? Are there any time bottlenecks? If s
 _can you identify any analyses that will require longer times?_
 
 In order to answer these questions I will perform (in this order):  
-1) **Genome assembly with _Canu_** (PacBio) 
+1) **Genome assembly with _Canu_** (PacBio) ~4.5h
 - Trimming is done in Canu (DNA-reads) - long reads
-2) **Check untrimmed Illumina reads with _FASTQC_**
-3) **Pre-processing with _Trimmomatic_**
+2) **Check untrimmed Illumina reads with _FASTQC_** ~unknown
+3) **Pre-processing with _Trimmomatic_** ~50min/file
 - Input: Illumina (DNA-reads) - short reads
-4) **Check trimmed illumination reads with _FASTQC_**
+4) **Check trimmed illumination reads with _FASTQC_** ~unknown
 - Output: HTML file I can check the quality in
-5) **Assembly quality evaluation with _Quast_**
+5) **Assembly quality evaluation with _Quast_** < 15min
 - Input: FASTA file from Canu
 - Output: Quality evaluation
-6) **Structural and functional annotation with _Prokka_**
+6) **Structural and functional annotation with _Prokka_** < 5min
 - Input: FASTA file from Canu
 - Output: 
-7) **Synteny comparison with a closely related genome with _Nucleotide BLAST_**
+7) **Synteny comparison with a closely related genome with _Nucleotide BLAST_** ~unknown
 - Input: FASTA file from Canu
 8) Differential expression analysis:
 
-A: Alignment with BWA
+A: Alignment with BWA (paired-end reads) ~30min
 
-B: Analysis with Htseq
+B: Analysis with Htseq (paired-end reads) ~2-7h
 
-C: Plotting with Deseq2
+C: Plotting with Deseq2 ~unknown
 
 There are some time bottlenecks - analyses that take longer computer time. These are using Canu (4.5h) for the DNA assembly and using Htseq (2-7h) for the differential expression since my aim is to work with paired-end reads.
 
