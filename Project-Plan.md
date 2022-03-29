@@ -25,10 +25,10 @@ In order to answer these questions I will perform (in this order):
 - Input: DNA - FASTA file (contigs.fasta) - output from Canu
 - Output: Text file (report.txt) - Quality evaluation report
 6) **Structural and functional annotation with _Prokka_** < 5min
-- Input: DNA - FASTA file (contains.fasta) - output from Canu
+- Input: DNA - FASTA file (contigs.fasta) - output from Canu
 - Output: Annotated FASTA file
 7) **Synteny comparison with a closely related genome with _Nucleotide BLAST_** ~unknown
-- Input: DNA - FASTA file (contains.fasta) - output from Canu + reference genome from NCBI
+- Input: DNA - FASTA file (contigs.fasta) - output from Canu **+** reference genome from NCBI
 - Output: BLAST output file
 - Visualisation in ACT
 - Input: BLAST output file
@@ -36,27 +36,31 @@ In order to answer these questions I will perform (in this order):
 8) Differential expression analysis:
 
 A: **Alignment with _BWA_** (paired-end reads) ~30min
-- Input 1: DNA - Annotated FASTA file - output from Prokka + RNA-Seq_BH 
-- Input 2: DNA - Annotated FASTA file - output from Prokka + RNA-Seq_Serum
+- Input 1: DNA - Annotated FASTA file - output from Prokka **+** RNA-Seq_BH 
+- Input 2: DNA - Annotated FASTA file - output from Prokka **+** RNA-Seq_Serum
 - Output: SAM (text file format)
 
-- Convert SAM files to BAM files using Samtools
+B: **Convert SAM files to BAM files using _Samtools_**
 Input: SAM
 Output: BAM
 
-B: **Analysis with _Htseq_** (paired-end reads) ~2-7h
+C: **Analysis with _Htseq_** (paired-end reads) ~2-7h
 - Input: BAM - output from BWA
 - Output: Genome count files
 
-C: **Check for regulations of genes and plotting in R with _Deseq2_** ~unknown
+D: **Check for regulations of genes in R with _Deseq2_** ~unknown
+- Import Deseq2 library!
 - Input: Genome count files - output from Htseq
-- Output: Up- and down regulation of genes 
-Plotting in R
+- Output: Table of up- and down regulation of genes 
+
+E: **Plotting in R**
 - Plot (fold change)
+- Input: Table of up- and down regulation of genes - Output from Deseq2
+- Output: Plot of fold change of the up- and down regulated genes
 
 There are some time bottlenecks - analyses that take longer computer time. These are using Canu (4.5h) for the DNA assembly and using Htseq (2-7h) for the differential expression since my aim is to work with paired-end reads.
 
-It will also be time consuming to read up on every analysis step and to write scrips/google for scripts and adjust them to my analysis. I think this is the part that can take the longest time in regard to the analyses that are not included as my bottlenecks. Analysis steps that needs to be read up on: Canu, FASTQC, Trimmomatic, Quast, Prokka, nBLAST, BWA, Htseq and Deseq2.
+It will also be time consuming to read up on every analysis step and to write scrips/google for scripts and adjust them to my analysis. I think this is the part that can take the longest time in regard to the analyses that are not included as my bottlenecks. Analysis steps that needs to be read up on: Canu, FASTQC, Trimmomatic, Quast, Prokka, nBLAST, BWA, Samtools, Htseq and Deseq2.
 
 
 * _What is the time frame for your project? Can you define some time checkpoints for_
