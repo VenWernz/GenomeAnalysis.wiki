@@ -5,4 +5,4 @@ Started writing on the project plan.
 Finished writing on the project plan. Started writing the batch script for Canu, named this "01_Canu.sh". Created this daily log and the page called "Documentation".
 
 ### 2022-MAR-30
-Started running my Canu script (13:37). Had to specify with -n in what folder I wanted the results saved. Created a sbatch script for my FastaQC, named this "01_FastaQC.sh".
+Started running my Canu script (13:37). Had to specify with -n in what folder I wanted the results saved. Created a sbatch script for my FastaQC, named this "01_FastaQC.sh". Started writing on my script for the Trimmomatic analysis, named this "03_Trimmomatic.sh".
