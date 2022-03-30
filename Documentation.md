@@ -20,3 +20,7 @@ Start a sbatch job:
 ```
 sbatch <name of script>
 ```
+Transfer files from UPPMAX to our own computer:
+```
+sync -P username@rackham.UPPMAX.uu.se:/path/to/your/file .
+```
