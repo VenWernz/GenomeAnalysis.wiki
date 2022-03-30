@@ -16,3 +16,7 @@ git status
 git commit -m "<Add comment here>"
 git push origin main
 ```
+Start a sbatch job:
+```
+sbatch <name of script>
+```
