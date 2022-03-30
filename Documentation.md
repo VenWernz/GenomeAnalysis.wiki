@@ -22,5 +22,7 @@ sbatch <name of script>
 ```
 Transfer files from UPPMAX to our own computer:
 ```
-rsync -P username@rackham.UPPMAX.uu.se:/path/to/your/file .
+scp username@rackham.UPPMAX.uu.se:/path/to/your/file .
 ```
+
+
