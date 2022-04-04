@@ -24,5 +24,8 @@ Transfer files from UPPMAX to our own computer:
 ```
 scp username@rackham.UPPMAX.uu.se:/path/to/your/file .
 ```
-
+Look if jobs are running in snowy:
+```
+jobinfo -M snowy -u vendz
+```
 
