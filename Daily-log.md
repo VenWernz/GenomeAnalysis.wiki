@@ -6,3 +6,6 @@ Finished writing on the project plan. Started writing the batch script for Canu,
 
 ### 2022-MAR-30
 Started running my Canu script (13:37). Created a sbatch script for my FastaQC, named this "01_FastaQC.sh". I ran the scrips for the untrimmed Illumina reads during this lab session as well. Started writing on my script for the Trimmomatic analysis, named this "03_Trimmomatic.sh". The Canu run ended successfully.
+
+### 2022-APR-05
+Wrote my Quast script, named this "04_Quast" and ran this. Wrote my Prokka script, named this "05_Prokka" and ran this. Both script completed successfully. 
