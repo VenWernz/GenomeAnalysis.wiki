@@ -1,5 +1,5 @@
 ### Timmomatic
-In my first Trimmomatic run I had these setting:
+In my first Trimmomatic run I had these settings:
 ```
 ILLUMINACLIP:/sw/apps/bioinfo/trimmomatic/0.36/rackham/adapters/TrueSeq3-PE.fa:2:30:10:2:keepBothReads LEADING:36 TRAILING:36 SLIDINGWINDOW:4:15 MINLEN:36 
 ```
