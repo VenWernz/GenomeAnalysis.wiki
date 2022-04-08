@@ -6,9 +6,10 @@ ILLUMINACLIP:/sw/apps/bioinfo/trimmomatic/0.36/rackham/adapters/TrueSeq3-PE.fa:2
 But then when I looked more closely at my reads before the trim I can see that these settings is definitely not the best for the reads I have. What I can see is that the forward read already look good and do not need trimming and that it is the reverse read that need the trimming. This trimming is only needed at the end of the read, the rest looks good. When I look at the "Adapter content" I can see that this is at zero and therefore I do not need the ILLUMINACLIP.
 <img width="500" alt="Screenshot 2022-04-08 at 13 56 59" src="https://user-images.githubusercontent.com/98101586/162430982-229fc829-8350-4837-9f15-2d25b3b14f16.png">
 
-What I want to do is to trim at the end of the read and to do this I will use: TRAILING. Looking at the graphs from the FastQC I can see that to remove the bases from the red area in "Per base sequence quality" I can set the TRAILING value to 20. By doing this the forward read will not be trimmed (since all values are already above 20) and the reversed read will be trimmed above the red area (as mentioned before). This will give me a good trim.
- 
+What I want to do is to trim at the end of the read and to do this I will use: TRAILING. Looking at the graphs from the FastQC I can see that to remove the bases from the red area in "Per base sequence quality" I can set the TRAILING value to 20. By doing this the forward read will not be trimmed (since all values are already above 20) and the reversed read will be trimmed above the red area (as mentioned before). This will give me a good trim. After reading the manual more closely I realised that TRAILING "Cut bases off the end of a read, if below a threshold quality". The number 20 that I earlier found is not this and therefore TRAILING is now set to 3.
 <img width="500" alt="Screenshot 2022-04-08 at 14 29 26" src="https://user-images.githubusercontent.com/98101586/162435706-c5737bdc-53b9-43be-b353-bde8881f3eea.png">
 
 _Reversed read before trimming_
+
+
 
