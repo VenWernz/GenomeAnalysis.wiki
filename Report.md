@@ -8,5 +8,6 @@ But then when I looked more closely at my sequences before the trim I can see th
 
 What I want to do is to trim at the end of the sequences and to do this I will use: TRAILING. Looking at the graphs from the FastQC I can see that to remove the bases from the red area I can set the TRAILING value to 20. By doing this the forward read will not be trimmed (since all values are already above 20) and the reversed read will be trimmed above the red area (as mentioned before). 
 <img width="500" alt="Screenshot 2022-04-08 at 14 29 26" src="https://user-images.githubusercontent.com/98101586/162435706-c5737bdc-53b9-43be-b353-bde8881f3eea.png">
+
 _Reversed read before trimming_
 
