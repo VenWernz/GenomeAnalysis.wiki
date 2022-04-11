@@ -12,3 +12,6 @@ Wrote my Quast script, named this "04_Quast.sh" and ran this. Did Quast without 
 
 ### 2022-APR-08
 Doing FastQC on trimmed reads, this script is called "07_FastQC.sh". Here looking at one direction at a time (forward/reverse) and therefore using the results for single reads instead of paired reads. Trimmomatic or FastQC seem to be not working, TA will help with troubleshooting. Rerun "04_Quast.sh" but this time with a reference genome. This was found by entering NCBI genome database and taking the top hit when searching for Enterococcus faecium (the bacterium from the article). Downloaded this file and then uploaded it to Uppmax. Created script for BWA, named this "08_BWA.sh"
+
+### 2022-APR-11
+Finished the script BWA and ran this. 
