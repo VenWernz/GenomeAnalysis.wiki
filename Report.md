@@ -1,3 +1,6 @@
+### Canu
+
+
 ### Timmomatic
 In my first Trimmomatic run I had these settings:
 ```
