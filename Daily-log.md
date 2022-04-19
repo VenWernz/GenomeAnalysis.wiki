@@ -15,3 +15,6 @@ Doing FastQC on trimmed reads, this script is called "07_FastQC.sh". Here lookin
 
 ### 2022-APR-11
 Finished the script BWA and ran this. Created script for converting SAM file to BAM file, named this "09_Samtools.sh". Waiting for BWA to be finished to be able to run the Samtools.
+
+### 2022-APR-19
+Redid the BWA script since it was wrong the last time. Chose to work with paired-end reads and chose to do an analysis on all of the three replicates.
