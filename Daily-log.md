@@ -17,4 +17,4 @@ Doing FastQC on trimmed reads, this script is called "07_FastQC.sh". Here lookin
 Finished the script BWA and ran this. Created script for converting SAM file to BAM file, named this "09_Samtools.sh". Waiting for BWA to be finished to be able to run the Samtools.
 
 ### 2022-APR-19
-Redid the BWA script since it was wrong the last time. Chose to work with paired-end reads and chose to do an analysis on all of the three replicates. Tried re-running Trimmomatic with new constraints: TRAILING:36 LEADING:36 and then looking at the paired-end reads in the FastQC.
+Redid the BWA script since it was wrong the last time. Chose to work with paired-end reads and chose to do an analysis on all of the three replicates. Tried re-running Trimmomatic with new constraints: TRAILING:36 LEADING:36 and then looking at the paired-end reads in the FastQC. Got a failure when running my BWA script regarding the memory in my folder and therefore chose to combine the Samtools and the BWA script to save the files as .bam files directly. 
