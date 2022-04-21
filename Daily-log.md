@@ -20,4 +20,4 @@ Finished the script BWA and ran this. Created script for converting SAM file to 
 Redid the BWA script since it was wrong the last time. Chose to work with paired-end reads and chose to do an analysis on all of the three replicates. Tried re-running Trimmomatic with new constraints: TRAILING:36 LEADING:36 and then looking at the paired-end reads in the FastQC. Got a failure when running my BWA script regarding the memory in my folder and therefore chose to combine the Samtools and the BWA script to save the files as .bam files directly. 
 
 ### 2022-APR-21
-Started writing on the script for Htseq, named this script "10_Htseq.sh". Got an error message telling me that it could not retrieve the index.
+Started writing on the script for Htseq, named this script "10_Htseq.sh". Got an error message telling me that it could not retrieve the index. Fixed errors and now Htseq is running. Created a script for Mummer, named this "12_Mummer.sh", finished in seconds.
