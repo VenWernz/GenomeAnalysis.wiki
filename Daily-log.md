@@ -21,3 +21,6 @@ Redid the BWA script since it was wrong the last time. Chose to work with paired
 
 ### 2022-APR-21
 Started writing on the script for Htseq, named this script "10_Htseq.sh". Got an error message telling me that it could not retrieve the index. Fixed errors and now Htseq is running. Created a script for Mummer, named this "12_Mummer.sh", finished in seconds.
+
+### 2022-APR-27
+Redid "10_Htseq.sh", added a for-loop to be able to handle all of the files - had missed this before. Now this is rerunning and I've started writing on the script for the R script for the Dseq analysis. Named this file "13_Deseq.r".
