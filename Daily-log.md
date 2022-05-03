@@ -24,3 +24,6 @@ Started writing on the script for Htseq, named this script "10_Htseq.sh". Got an
 
 ### 2022-APR-27
 Redid "10_Htseq.sh", added a for-loop to be able to handle all of the files - had missed this before. Now this is rerunning and I've started writing on the script for the R script for the Dseq analysis. Named this file "13_Deseq.r".
+
+### 2022-MAY-03
+Finished the script for the Deseq and ran this. Got a nice plot with up- and down regulated genes but did not get the names of the genes. Therefore I started writing on an R script taking out the top 10 minimum and maximum regulated genes and their description - named this script "XXX.py".
