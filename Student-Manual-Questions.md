@@ -5,3 +5,4 @@ The FASTQ file is a text-based format containing sequence identification, raw se
 
 _How is the quality of the data stored in the FASTQ files? How are paired reads identified?_
 
+The quality of the data is stored on the 4:th line in the form of different symbols. Each symbol represent a score for the quality at that position.
