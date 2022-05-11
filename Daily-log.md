@@ -29,4 +29,4 @@ Redid "10_Htseq.sh", added a for-loop to be able to handle all of the files - ha
 Finished the script for the Deseq and ran this. Got a nice plot with up- and down regulated genes but did not get the names of the genes. Therefore I started writing on an R script taking out the top 10 minimum and maximum regulated genes and their description - named this script "14_LogValues.py".
 
 ### 2022-MAY-11
-Finished my python script "14_LogValues.py" that now creates a csv file with the top 10 up- and downregulated genes with information about what each gene do, what the name of the gene is and what log value it have. 
+Finished my python script "14_LogValues.py" that now creates a csv file with the top 10 up- and downregulated genes with information about what each gene do, what the name of the gene is and what log value it have. Created a script called "17_Mummer_Illumina.sh" to do mummer on my Illumina DNA assembly reads as well (that I got from Spades).
