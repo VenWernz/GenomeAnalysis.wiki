@@ -36,3 +36,7 @@ Module load for running Rscript with DEseq2:
 ```
  module load R_packages/4.1.1
 ```
+Interactive session for ACT:
+```
+interactive -A uppmax2022-2-5 -M snowy -p core -n 2 -t 04:00:00 --reservation=uppmax2022-2-5_10
+```
