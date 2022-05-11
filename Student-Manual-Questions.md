@@ -6,3 +6,10 @@ The FASTQ file is a text-based format containing sequence identification, raw se
 _How is the quality of the data stored in the FASTQ files? How are paired reads identified?_
 
 The quality of the data is stored on the 4:th line in the form of different symbols. Each symbol represent a score for the quality at that position.
+
+### DEseq2
+
+_Do you need a normalization step? What would you normalize against? Does
+DESeq do it?_
+
+Yes I could need a normalisation step since I'm working with three biological replicates that can have different read counts.
