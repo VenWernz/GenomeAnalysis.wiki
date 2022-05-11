@@ -1,7 +1,7 @@
-### Canu
+# Canu
 
 
-### Timmomatic
+# Timmomatic
 In my first Trimmomatic run I had these settings:
 ```
 ILLUMINACLIP:/sw/apps/bioinfo/trimmomatic/0.36/rackham/adapters/TrueSeq3-PE.fa:2:30:10:2:keepBothReads LEADING:36 TRAILING:36 SLIDINGWINDOW:4:15 MINLEN:36 
@@ -15,4 +15,19 @@ What I want to do is to trim at the end of the read and to do this I will use: T
 _Reversed read before trimming_
 
 
+# Mummer
+### Mummer - Illumina 
+<img width="600" alt="Screenshot 2022-05-11 at 15 46 48" src="https://user-images.githubusercontent.com/98101586/167865063-985bc7cf-7cbc-47c3-9bd9-9c3e62985fd0.png">
+
+### Mummer - PacBio
+<img width="600" alt="Screenshot 2022-05-11 at 15 47 16" src="https://user-images.githubusercontent.com/98101586/167865151-2b897b86-6176-4112-af14-34fb9eefa991.png">
+
+# Deseq
+Volcano plot of up- and down regulated genes:
+
+<img width="450" alt="Screenshot 2022-05-11 at 15 49 45" src="https://user-images.githubusercontent.com/98101586/167865669-176f0bd0-3de2-4672-9c8e-17593c036320.png">
+
+From the data in this image above a table with the top 10 up- and down regulated genes were created.
+
+<img width="800" alt="Screenshot 2022-05-11 at 15 54 22" src="https://user-images.githubusercontent.com/98101586/167866741-143ec56c-5932-4781-8374-8ac113b22429.png">
 
