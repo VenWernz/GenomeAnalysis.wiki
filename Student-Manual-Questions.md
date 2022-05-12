@@ -10,8 +10,8 @@ The quality of the data is stored on the 4:th line in the form of different symb
 _How is the quality of your data?_
 
 The reads provided are already trimmed reads and therefore my RNA Illumina data looks like this before being trimmed (Per base sequence quality):
-<img width="500" alt="Screenshot 2022-05-12 at 15 34 15" src="https://user-images.githubusercontent.com/98101586/168087115-811d8bf4-7a64-47ac-8b73-80c8f2319c78.png">
-<img width="500" alt="Screenshot 2022-05-12 at 15 34 50" src="https://user-images.githubusercontent.com/98101586/168087314-c35732b0-30a7-4b7c-8877-60205f182055.png">
+<img width="400" alt="Screenshot 2022-05-12 at 15 34 15" src="https://user-images.githubusercontent.com/98101586/168087115-811d8bf4-7a64-47ac-8b73-80c8f2319c78.png">
+<img width="400" alt="Screenshot 2022-05-12 at 15 34 50" src="https://user-images.githubusercontent.com/98101586/168087314-c35732b0-30a7-4b7c-8877-60205f182055.png">
 
 Since I want to continue to work with paired reads through my analyses I look at both the forward- and reverse reads. Here above you can see the forward to the left and the reverse to the right. As we can see here the quality of the forward read is really good with a quality score above 30, while the quality of the reverse read can be improved.
 
