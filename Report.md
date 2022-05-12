@@ -1,9 +1,15 @@
-# FastQC - RNA reads quality control
+# RNA reads quality control
+```
+FastQC
+```
 Before starting to work with the RNA Illumina reads it is important to check the quality of the raw data to see if there is some trimming needed. If the quality is good enough we could continue with the raw reads. Therefore we need to remove those parts of the reads with low quality. When the trimming of the reads is done it is important to come back and look at the reads again to see that the quality actually did improve. 
 
 For checking the quality of a read I have chosen to work with the software FastQC. I created the script "02_FastQC.sh" where I could run this analysis. 
 
-# Timmomatic
+# Reads preprocessing
+```
+Trimmomatic
+```
 In my first Trimmomatic run I had these settings:
 ```
 ILLUMINACLIP:/sw/apps/bioinfo/trimmomatic/0.36/rackham/adapters/TrueSeq3-PE.fa:2:30:10:2:keepBothReads LEADING:36 TRAILING:36 SLIDINGWINDOW:4:15 MINLEN:36 
@@ -16,8 +22,23 @@ What I want to do is to trim at the end of the read and to do this I will use: T
 
 _Reversed read before trimming_
 
+# Genome and Metagenome Assembly (DNA)
+```
+Canu
+```
 
-# Mummer
+```
+Extra analysis: Spades
+```
+
+# Assembly evaluation
+```
+Quast
+```
+
+```
+Mummer
+```
 ### Mummer - Illumina 
 <img width="600" alt="Screenshot 2022-05-11 at 15 46 48" src="https://user-images.githubusercontent.com/98101586/167865063-985bc7cf-7cbc-47c3-9bd9-9c3e62985fd0.png">
 
@@ -33,3 +54,41 @@ From the data in this image above a table with the top 10 up- and down regulated
 
 <img width="800" alt="Screenshot 2022-05-11 at 15 54 22" src="https://user-images.githubusercontent.com/98101586/167866741-143ec56c-5932-4781-8374-8ac113b22429.png">
 
+# Annotation
+```
+Prokka
+```
+
+# Homology search
+```
+Blastn
+```
+
+# Mapping
+```
+BWA
+```
+
+# Post-mapping analyses
+```
+SAMtools
+```
+
+# Read counting
+```
+HTSeq
+```
+
+# Expression analyses
+```
+DESeq2
+```
+
+```
+Python script
+```
+
+# Visualisation of the genomes
+```
+Artemis Comparison Tool (ACT)
+```
