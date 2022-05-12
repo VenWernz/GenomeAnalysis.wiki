@@ -18,7 +18,7 @@ In order to answer these questions I will perform (in this order):
 3) **Pre-processing with _Trimmomatic_** ~50min/file
 - Input: DNA - FASTAQ file (Illumina) - short reads 
 - Output: DNA - FASTAQ file
-4) **Check trimmed illumination reads with _FASTQC_** ~unknown
+4) **Check trimmed Illumina reads with _FASTQC_** ~unknown
 - Input: DNA - FASTAQ file (Illumina) - output from _Trimmomatic_ 
 - Output: HTML file with quality control
 5) **Assembly quality evaluation with _Quast_** < 15min
