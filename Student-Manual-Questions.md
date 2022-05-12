@@ -27,5 +27,5 @@ DESeq do it?_
 Yes I could need a normalisation step since I'm working with three biological replicates that can have different read counts.
 
 **References**
-1. Course material, Lecture "Sequencing technologies - Output, quality etc.", 2022-03-2. ecSeq Bioinformatics. Why does the per base sequence quality decrease over the read in Illumina? 2017. https://www.ecseq.com/support/ngs/why-does-the-sequence-quality-decrease-over-the-read-in-illumina
-3. 
+1. Course material, Lecture "Sequencing technologies - Output, quality etc.", 2022-03-24
+2. ecSeq Bioinformatics. Why does the per base sequence quality decrease over the read in Illumina? 2017. https://www.ecseq.com/support/ngs/why-does-the-sequence-quality-decrease-over-the-read-in-illumina
