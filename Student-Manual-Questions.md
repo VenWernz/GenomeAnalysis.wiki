@@ -25,6 +25,16 @@ _How many reads have been discarded after trimming?_
 
 After trimming they where xxx reads discarded.
 
+_How can this affect your future analyses and results?_
+
+_How is the quality of your data after trimming?_
+
+_What do the LEADING, TRAILING and SLIDINGWINDOW options do?_
+
+LEADING - Cut bases off the start of a read, if the base is below the set threshold quality 
+TRAILING - Cut bases of at the end of a read, if the base is below the set threshold quality
+SLIDINGWINDOW - Scanning starts at the 5' end and trims the reads once the average quality within a sliding window falls below the set threshold. 
+
 ### DEseq2
 
 _Do you need a normalization step? What would you normalize against? Does
