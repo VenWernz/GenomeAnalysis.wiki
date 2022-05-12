@@ -31,19 +31,102 @@ _How is the quality of your data after trimming?_
 
 _What do the LEADING, TRAILING and SLIDINGWINDOW options do?_
 
-LEADING - Cut bases off the start of a read, if the base is below the set threshold quality.
+LEADING - Cut bases off at the start of a read, if the base is below the set threshold quality.
 
 TRAILING - Cut bases of at the end of a read, if the base is below the set threshold quality.
 
-SLIDINGWINDOW - Scanning starts at the 5' end and trims the reads once the average quality within a sliding window falls below the set threshold. 
+SLIDINGWINDOW - Scanning starts at the 5' end and trims the reads once the average quality within a sliding window falls below the set threshold (3). 
+
+### Canu/Spades
+_What information can you get from the plots and reports given by the assembler (if you get any)?_
+
+_What intermediate steps generate informative output about the assembly?_
+
+_How many contigs do you expect? How many do you obtain?_
+
+_What is the difference between a ‘contig’ and a ‘unitig’?_
+
+_What is the difference between a ‘contig’ and a ‘scaffold’?_
+
+_What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?_
+
+_Some assemblers can include a read-correction step before doing the assembly. What is this step doing?_
+
+_How different do different assemblers perform for the same data?_
+
+_Can you see any other letter apart from AGTC in your assembly? If so, what are those?_
+
+### Quast/MUMmerplot
+_What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)_
+
+_How does your assembly compare with the reference assembly? What can have caused the differences?_
+
+_Why do you think your assembly is better/worse than the public one?_
+
+_When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes._
+* _Is this expected?_
+* _Does that mean your assembly is bad? Why?_
+
+### Prokka
+_What types of features are detected by the software? Which ones are more reliable a priori?_
+
+_How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?_
+
+_Why is it more difficult to do the functional annotation in eukaryotic genomes?_
+
+_How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?_
+
+_How can you evaluate the quality of the obtained functional annotation?_
+
+_How comparable are the results obtained from two different structural annotation softwares?_
+
+### Blastn
+_How relevant is the output format that you choose?_
+
+_How do the resulting hits vary when you change the minimum e-value?_
+
+_How is the alignment score calculated?_
+
+_How important is the number of threads when you blast against a database, or against a particular sequence?_
+
+### BWA
+_What percentage of your reads map back to your contigs? Why do you think that is?_
+
+_What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?_
+
+_What percentage of reads map to genes?_
+
+_How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?_
+
+_What do you interpret from your read coverage differences across the genome?_
+
+_Do you see big differences between replicates?_
+
+### SAMtools
+_What is the structure of a SAM file, and how does it relate to a BAM file?_
+
+_What is the structure of vcf and bcf files?_
+
+_How many SNPs and INDELs do you get?_
+
+_How is the quality of those variants?_
+
+_What is the difference between the variant quality, the mapping quality and the fastq quality?_
+
+_How are these variantes distributed along the genome?_
+
+### HTSeq
+_What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?_
+
+_In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?_
 
 ### DEseq2
 
-_Do you need a normalization step? What would you normalize against? Does
-DESeq do it?_
+_Do you need a normalization step? What would you normalize against? Does DESeq do it?_
 
 Yes I could need a normalisation step since I'm working with three biological replicates that can have different read counts.
 
 **References**
 1. Course material, Lecture "Sequencing technologies - Output, quality etc.", 2022-03-24
 2. ecSeq Bioinformatics. Why does the per base sequence quality decrease over the read in Illumina? 2017. https://www.ecseq.com/support/ngs/why-does-the-sequence-quality-decrease-over-the-read-in-illumina
+3. usadellab. Trimmomatic Manual: V0.32. http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
