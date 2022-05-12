@@ -31,8 +31,10 @@ _How is the quality of your data after trimming?_
 
 _What do the LEADING, TRAILING and SLIDINGWINDOW options do?_
 
-LEADING - Cut bases off the start of a read, if the base is below the set threshold quality 
-TRAILING - Cut bases of at the end of a read, if the base is below the set threshold quality
+LEADING - Cut bases off the start of a read, if the base is below the set threshold quality.
+
+TRAILING - Cut bases of at the end of a read, if the base is below the set threshold quality.
+
 SLIDINGWINDOW - Scanning starts at the 5' end and trims the reads once the average quality within a sliding window falls below the set threshold. 
 
 ### DEseq2
