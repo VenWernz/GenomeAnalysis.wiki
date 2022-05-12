@@ -1,6 +1,6 @@
 # RNA reads quality control
 ```
-FastQC
+FastQC - "02_FastQC.sh" + "07_FastQC_2.sh"
 ```
 Before starting to work with the RNA Illumina reads it is important to check the quality of the raw data to see if there is some trimming needed. If the quality is good enough we could continue with the raw reads. Therefore we need to remove those parts of the reads with low quality. When the trimming of the reads is done it is important to come back and look at the reads again to see that the quality actually did improve. 
 
@@ -8,7 +8,7 @@ For checking the quality of a read I have chosen to work with the software FastQ
 
 # Reads preprocessing
 ```
-Trimmomatic
+Trimmomatic - "03_Trimmomatic.sh"
 ```
 In my first Trimmomatic run I had these settings:
 ```
@@ -24,20 +24,20 @@ _Reversed read before trimming_
 
 # Genome and Metagenome Assembly (DNA)
 ```
-Canu
+Canu - "01_Canu.sh"
 ```
 
 ```
-Extra analysis: Spades
+Extra analysis: Spades - "11_Spades.sh"
 ```
 
-# Assembly evaluation
+# Assembly evaluation 
 ```
-Quast
+Quast - "04_Quast.sh"
 ```
 
 ```
-Extra analysis: Mummer
+Extra analysis: Mummer - "12_Mummer.sh" + "16_Mummer_Illumina.sh"
 ```
 ### Mummer - Illumina 
 <img width="600" alt="Screenshot 2022-05-11 at 15 46 48" src="https://user-images.githubusercontent.com/98101586/167865063-985bc7cf-7cbc-47c3-9bd9-9c3e62985fd0.png">
@@ -45,7 +45,35 @@ Extra analysis: Mummer
 ### Mummer - PacBio
 <img width="600" alt="Screenshot 2022-05-11 at 15 47 16" src="https://user-images.githubusercontent.com/98101586/167865151-2b897b86-6176-4112-af14-34fb9eefa991.png">
 
-# Deseq
+# Annotation
+```
+Prokka - "05_Prokka.sh"
+```
+
+# Homology search
+```
+Blastn - "06_Blast.sh"
+```
+
+# Mapping
+```
+BWA - "08_BWA.sh"
+```
+
+# Post-mapping analyses
+```
+SAMtools - "08_BWA.sh"
+```
+
+# Read counting
+```
+HTSeq - "10_Htseq.sh"
+```
+
+# Expression analyses
+```
+DESeq2 - "13_Deseq.r"
+```
 Volcano plot of up- and down regulated genes:
 
 <img width="450" alt="Screenshot 2022-05-11 at 15 49 45" src="https://user-images.githubusercontent.com/98101586/167865669-176f0bd0-3de2-4672-9c8e-17593c036320.png">
@@ -54,38 +82,9 @@ From the data in this image above a table with the top 10 up- and down regulated
 
 <img width="800" alt="Screenshot 2022-05-11 at 15 54 22" src="https://user-images.githubusercontent.com/98101586/167866741-143ec56c-5932-4781-8374-8ac113b22429.png">
 
-# Annotation
-```
-Prokka
-```
-
-# Homology search
-```
-Blastn
-```
-
-# Mapping
-```
-BWA
-```
-
-# Post-mapping analyses
-```
-SAMtools
-```
-
-# Read counting
-```
-HTSeq
-```
-
-# Expression analyses
-```
-DESeq2
-```
 
 ```
-Python script
+Python script - "14_LogValues.py"
 ```
 
 # Visualisation of the genomes
