@@ -9,7 +9,7 @@ The quality of the data is stored on the 4:th line in the form of different symb
 
 _How is the quality of your data?_
 
-The reads provided are already trimmed reads and therefore my RNA Illumina data looks like this before being trimmed:
+The reads provided are already trimmed reads and therefore my RNA Illumina data looks like this before being trimmed (Per base sequence quality):
 <img width="500" alt="Screenshot 2022-05-12 at 15 34 15" src="https://user-images.githubusercontent.com/98101586/168087115-811d8bf4-7a64-47ac-8b73-80c8f2319c78.png">
 <img width="500" alt="Screenshot 2022-05-12 at 15 34 50" src="https://user-images.githubusercontent.com/98101586/168087314-c35732b0-30a7-4b7c-8877-60205f182055.png">
 
@@ -18,6 +18,11 @@ Since I want to continue to work with paired reads through my analyses I look at
 _What can generate the issues you observe in your data? Can these cause any
 problems during subsequent analyses?_
 Say I were not to trim and try to get a good quality for my reverse read. This could then lead to problems in later analyses due to, for example, the bases being incorrect. This could then lead to the mapping to the genome being wrong and that the whole pipeline not good. The quality of the data coming out is never better than the quality of the data coming in. A general problem found in Illumina reads are a decreasing quality over the read - exactly as we see in the graph to the right. This phenomenon is called "phasing". Phasing is when a nucleotides blocker is not correctly removed after signal detection - this means that in the next cycle in the Illumina - the same nucleotide will be read again. For longer reads the error gets bigger since the signal gets more asynchronous (2).
+
+### Trimmomatic
+_How many reads have been discarded after trimming?_
+
+After trimming they where xxx reads discarded.
 
 ### DEseq2
 
