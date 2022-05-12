@@ -37,7 +37,7 @@ Quast
 ```
 
 ```
-Mummer
+Extra analysis: Mummer
 ```
 ### Mummer - Illumina 
 <img width="600" alt="Screenshot 2022-05-11 at 15 46 48" src="https://user-images.githubusercontent.com/98101586/167865063-985bc7cf-7cbc-47c3-9bd9-9c3e62985fd0.png">
