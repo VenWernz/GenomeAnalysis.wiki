@@ -1,4 +1,4 @@
-# FastQC
+# FastQC - RNA reads quality control
 Before starting to work with the Illumina reads it is important to check the quality of the raw data to see if there is some trimming needed. If the quality is good enough we could continue with the raw reads, but this is rarely the case. Therefore we need to remove those parts of the reads with low quality. When the trimming of the reads is done it is important to come back and look at the reads again to see that the quality actually did improve. 
 
 For checking the quality of a read I have chosen to work with the software FastQC. 
