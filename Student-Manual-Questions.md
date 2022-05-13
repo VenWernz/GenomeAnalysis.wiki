@@ -23,7 +23,10 @@ Say I were not to trim and try to get a good quality for my reverse read. This c
 ### Trimmomatic
 _How many reads have been discarded after trimming?_
 
-After trimming they where xxx reads discarded.
+This is the output from Trimmomatic:
+```
+Input Read Pairs: 1666667 Both Surviving: 1666667 (100.00%) Forward Only Surviving: 0 (0.00%) Reverse Only Surviving: 0 (0.00%) Dropped: 0 (0.00%)
+```
 
 _How can this affect your future analyses and results?_
 How many reads that have been discarded can affect the analysis by for example a too big part being deleted. This will lead to that we can miss the expression of some genes. This would mean that one gene that is expressed would look at if it were not and this would then affect the future analyses and in the end the result. In the same time we do not want to keep poor quality since we do not want it to wrongly map and give us an untrue result in the end. 
@@ -50,12 +53,11 @@ _What information can you get from the plots and reports given by the assembler 
 From Canu: The information I can get from the plots and reports given are histogram of read lengths, k-mers in the raw and corrected reads, summary of corrected data, summary of overlaps, summary of contain lengths and more. For example: in the output file named "efaecium.contigs.layout.tigInfo" I have gotten information about the contigs, coverage, number of reads and other metadata (4).
 
 _What intermediate steps generate informative output about the assembly?_
-Trimming etc.
+One example of an intermediate step that generate informative output about the assembly is the trimming step. The trimming in Canu is   
 
 _How many contigs do you expect? How many do you obtain?_
 
-From the article we can conclude that we expected to find x contigs. Instead I obtained 8 contigs (total length 3149645).
-
+From the article we can see (in the Results) that we expected to find 6 plasmid (total length 2,765,010 nt), so in total 7 contigs. Instead I obtained 8 contigs (total length 3,149,645). From this we can conclude that the assembly was 
 
 _What is the difference between a ‘contig’ and a ‘unitig’?_
 
@@ -67,10 +69,13 @@ A scaffold on the other hand is a set of ordered and oriented contigs. It can be
 
 _What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?_
 
+A k-mer are a substring of a sequence of the length k and are used to match unitigs and contigs. A shorter k-mer length increases computation time but makes the coverage higher while a longer length decreases computation time but makes coverage lower. Having a too short k-mer can also lead to bad specificity and mapping to the wrong place. 
 
 _Some assemblers can include a read-correction step before doing the assembly. What is this step doing?_
 
 _How different do different assemblers perform for the same data?_
+
+In this project I have only worked with PacBio for the Canu software. Using different assemblers could lead to different results since different assemblers uses different algorithms. 
 
 _Can you see any other letter apart from AGTC in your assembly? If so, what are those?_
 
