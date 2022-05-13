@@ -4,7 +4,7 @@ FastQC - "02_FastQC.sh" + "07_FastQC_2.sh"
 ```
 Before starting to work with the RNA Illumina reads it is important to check the quality of the raw data to see if there is some trimming needed. If the quality is good enough we could continue with the raw reads. Therefore we need to remove those parts of the reads with low quality. When the trimming of the reads is done it is important to come back and look at the reads again to see that the quality actually did improve. 
 
-For checking the quality of a read I have chosen to work with the software FastQC. I created the script "02_FastQC.sh" where I could run this analysis. 
+For checking the quality of a read I have chosen to work with the software FastQC. I created the script "02_FastQC.sh" where I could run this analysis. Then I copied this script and created "07_FastQC_2.sh" to do the FastQC after trimming the reads with the software Trimmomatic.
 
 # Reads preprocessing
 ```
