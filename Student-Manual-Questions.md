@@ -50,7 +50,7 @@ _What information can you get from the plots and reports given by the assembler 
 From Canu: The information I can get from the plots and reports given are histogram of read lengths, k-mers in the raw and corrected reads, summary of corrected data, summary of overlaps, summary of contain lengths and more. For example: in the output file named "efaecium.contigs.layout.tigInfo" I have gotten information about the contigs, coverage, number of reads and other metadata (4).
 
 _What intermediate steps generate informative output about the assembly?_
-
+Trimming etc.
 
 _How many contigs do you expect? How many do you obtain?_
 
