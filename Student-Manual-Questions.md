@@ -53,7 +53,7 @@ _What information can you get from the plots and reports given by the assembler 
 From Canu: The information I can get from the plots and reports given are histogram of read lengths, k-mers in the raw and corrected reads, summary of corrected data, summary of overlaps, summary of contain lengths and more. For example: in the output file named "efaecium.contigs.layout.tigInfo" I have gotten information about the contigs, coverage, number of reads and other metadata (4).
 
 _What intermediate steps generate informative output about the assembly?_
-One example of an intermediate step that generate informative output about the assembly is the trimming step. The trimming in Canu is   
+One example of an intermediate step that generate informative output about the assembly is the trimming step. The assembly also correct reads and can determine if a read is too short to be corrected etc.
 
 _How many contigs do you expect? How many do you obtain?_
 
@@ -69,15 +69,18 @@ A scaffold on the other hand is a set of ordered and oriented contigs. It can be
 
 _What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?_
 
-A k-mer are a substring of a sequence of the length k and are used to match unitigs and contigs. A shorter k-mer length increases computation time but makes the coverage higher while a longer length decreases computation time but makes coverage lower. Having a too short k-mer can also lead to bad specificity and mapping to the wrong place. 
+A k-mer are a substring of a sequence of the length k and are used to match unitigs and contigs. A shorter k-mer length increases computation time but makes the coverage higher while a longer length decreases computation time but makes coverage lower. Having a too short k-mer can also lead to bad specificity and mapping to the wrong place. Whilst a too long k-mer will lead to too much gaps (6). A lot of tools sets the k-mer value to 31 since this can be translated into 65 bit systems which should be specific enough for the bacterial genome being worked with in this analysis.
 
 _Some assemblers can include a read-correction step before doing the assembly. What is this step doing?_
+The read-corrector step is, in Canu, a step where the software do a correction of the read before starting the assembly. It corrects and trims overlaps that are wrong and then correct the full sequences. All so that the assembly will become as good as possible. 
 
 _How different do different assemblers perform for the same data?_
 
-In this project I have only worked with PacBio for the Canu software. Using different assemblers could lead to different results since different assemblers uses different algorithms. 
+In this project I have only worked with PacBio for the Canu software. Using different assemblers could lead to different results since different assemblers uses different algorithms. The intermediate steps, such as the read-corrector step in Canu, is also different between the algorithms. Using different assemblies usually give almost the same answer.
 
 _Can you see any other letter apart from AGTC in your assembly? If so, what are those?_
+
+No I can't.
 
 ### Quast/MUMmerplot
 _What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)_
@@ -155,3 +158,4 @@ Yes I could need a normalisation step since I'm working with three biological re
 3. usadellab. Trimmomatic Manual: V0.32. http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
 4. Canu. Canu Tutorial. https://canu.readthedocs.io/en/latest/tutorial.html#outputs
 5. Celera Assembler Terminology. http://wgs-assembler.sourceforge.net/wiki/index.php/Celera_Assembler_Terminology
+6. Course material, Lecture "de novo DNA assembly algorithms", 2022-03-29
