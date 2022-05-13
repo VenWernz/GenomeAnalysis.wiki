@@ -32,8 +32,7 @@ _How is the quality of your data after trimming?_
 Before trimming my data looked good (because of the pre-trimming) but after the trimming I got an even better result - at least for the reverse read. This will lead to good mapping and assembly.
 <img width="400" alt="Screenshot 2022-05-13 at 10 32 37" src="https://user-images.githubusercontent.com/98101586/168244213-a51d6faf-4114-4827-89b5-b962b435b736.png">
 <img width="400" alt="Screenshot 2022-05-13 at 10 33 10" src="https://user-images.githubusercontent.com/98101586/168244317-2999d281-4c1d-45f1-9e10-2b5ac5592254.png">
-
-**_Before vs After_**
+Before vs After trimming (reverse read)
 
 
 _What do the LEADING, TRAILING and SLIDINGWINDOW options do?_
