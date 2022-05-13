@@ -53,15 +53,20 @@ _What intermediate steps generate informative output about the assembly?_
 
 
 _How many contigs do you expect? How many do you obtain?_
+
 From the article we can conclude that we expected to find x contigs. Instead I obtained 8 contigs (total length 3149645).
 
 
 _What is the difference between a ‘contig’ and a ‘unitig’?_
-A contain is built of unitigs. A unitig is a 
+
+A contig is a set of unitigs. A unitig is a high-confidence contig, in other words is it a contig of very high accuracy. The contig is therefore a set of reads which leaves no gaps and are a longer sequence than only a unitig (5).
 
 _What is the difference between a ‘contig’ and a ‘scaffold’?_
 
+A scaffold on the other hand is a set of ordered and oriented contigs. It can be gaps in the sequence. The scaffold is longer than the contig (5).
+
 _What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?_
+
 
 _Some assemblers can include a read-correction step before doing the assembly. What is this step doing?_
 
@@ -144,3 +149,4 @@ Yes I could need a normalisation step since I'm working with three biological re
 2. ecSeq Bioinformatics. Why does the per base sequence quality decrease over the read in Illumina? 2017. https://www.ecseq.com/support/ngs/why-does-the-sequence-quality-decrease-over-the-read-in-illumina
 3. usadellab. Trimmomatic Manual: V0.32. http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
 4. Canu. Canu Tutorial. https://canu.readthedocs.io/en/latest/tutorial.html#outputs
+5. Celera Assembler Terminology. http://wgs-assembler.sourceforge.net/wiki/index.php/Celera_Assembler_Terminology
