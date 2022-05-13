@@ -78,14 +78,17 @@ Volcano plot of up- and down regulated genes:
 
 <img width="450" alt="Screenshot 2022-05-11 at 15 49 45" src="https://user-images.githubusercontent.com/98101586/167865669-176f0bd0-3de2-4672-9c8e-17593c036320.png">
 
-From the data in this image above a table with the top 10 up- and down regulated genes were created.
-
-<img width="800" alt="Screenshot 2022-05-11 at 15 54 22" src="https://user-images.githubusercontent.com/98101586/167866741-143ec56c-5932-4781-8374-8ac113b22429.png">
-
 
 ```
 Python script - "14_LogValues.py"
 ```
+From the data in the volcano plot above a table with the top 10 up- and down regulated genes were created.
+
+<img width="800" alt="Screenshot 2022-05-11 at 15 54 22" src="https://user-images.githubusercontent.com/98101586/167866741-143ec56c-5932-4781-8374-8ac113b22429.png">
+
+From the article: "The purine metabolism genes purL, purH, purD, which were found to be required for growth in serum in our Tn-seq experiments, were among those that were significantly upregulated during growth in serum compared to growth in rich medium."
+
+As we can see in the table over up- and down regulated genes these three are found among the most upregulated genes among with other purine metabolism genes. This means that the analysis have been successful. 
 
 # Visualisation of the genomes
 ```
