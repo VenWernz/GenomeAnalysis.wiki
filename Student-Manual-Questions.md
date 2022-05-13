@@ -26,8 +26,10 @@ _How many reads have been discarded after trimming?_
 After trimming they where xxx reads discarded.
 
 _How can this affect your future analyses and results?_
+How many reads that have been discarded can affect the analysis by for example a too big part being deleted. This will lead to that we can miss the expression of some genes. This would mean that one gene that is expressed would look at if it were not and this would then affect the future analyses and in the end the result. In the same time we do not want to keep poor quality since we do not want it to wrongly map and give us an untrue result in the end. 
 
 _How is the quality of your data after trimming?_
+Before trimming my data looked good (because of the pre-trimming) but after the trimming I got an even better result - at least for the reverse read. This will lead to good mapping and assembly.
 
 _What do the LEADING, TRAILING and SLIDINGWINDOW options do?_
 
