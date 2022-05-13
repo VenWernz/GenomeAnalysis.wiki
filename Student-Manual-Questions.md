@@ -32,6 +32,7 @@ _How is the quality of your data after trimming?_
 Before trimming my data looked good (because of the pre-trimming) but after the trimming I got an even better result - at least for the reverse read. This will lead to good mapping and assembly.
 <img width="400" alt="Screenshot 2022-05-13 at 10 32 37" src="https://user-images.githubusercontent.com/98101586/168244213-a51d6faf-4114-4827-89b5-b962b435b736.png">
 <img width="400" alt="Screenshot 2022-05-13 at 10 33 10" src="https://user-images.githubusercontent.com/98101586/168244317-2999d281-4c1d-45f1-9e10-2b5ac5592254.png">
+
 Before vs After trimming (reverse read)
 
 
@@ -46,9 +47,14 @@ SLIDINGWINDOW - Scanning starts at the 5' end and trims the reads once the avera
 ### Canu/Spades
 _What information can you get from the plots and reports given by the assembler (if you get any)?_
 
+From Canu: The information I can get from the plots and reports given are histogram of read lengths, k-mers in the raw and corrected reads, summary of corrected data, summary of overlaps, summary of contain lengths and more. For example: in the output file named "efaecium.contigs.layout.tigInfo" I have gotten information about the contigs, coverage, number of reads and other metadata (4).
+
 _What intermediate steps generate informative output about the assembly?_
 
+
 _How many contigs do you expect? How many do you obtain?_
+From the article we can conclude that we expected to find x contigs. Instead I obtained 8 contigs (total length 3149645).
+
 
 _What is the difference between a ‘contig’ and a ‘unitig’?_
 
@@ -136,3 +142,4 @@ Yes I could need a normalisation step since I'm working with three biological re
 1. Course material, Lecture "Sequencing technologies - Output, quality etc.", 2022-03-24
 2. ecSeq Bioinformatics. Why does the per base sequence quality decrease over the read in Illumina? 2017. https://www.ecseq.com/support/ngs/why-does-the-sequence-quality-decrease-over-the-read-in-illumina
 3. usadellab. Trimmomatic Manual: V0.32. http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
+4. Canu. Canu Tutorial. https://canu.readthedocs.io/en/latest/tutorial.html#outputs
