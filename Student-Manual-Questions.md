@@ -57,6 +57,7 @@ From the article we can conclude that we expected to find x contigs. Instead I o
 
 
 _What is the difference between a ‘contig’ and a ‘unitig’?_
+A contain is built of unitigs. A unitig is a 
 
 _What is the difference between a ‘contig’ and a ‘scaffold’?_
 
