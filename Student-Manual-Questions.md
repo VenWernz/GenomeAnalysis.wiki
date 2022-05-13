@@ -29,15 +29,16 @@ Input Read Pairs: 1666667 Both Surviving: 1666667 (100.00%) Forward Only Survivi
 ```
 
 _How can this affect your future analyses and results?_
+
 How many reads that have been discarded can affect the analysis by for example a too big part being deleted. This will lead to that we can miss the expression of some genes. This would mean that one gene that is expressed would look at if it were not and this would then affect the future analyses and in the end the result. In the same time we do not want to keep poor quality since we do not want it to wrongly map and give us an untrue result in the end. 
 
 _How is the quality of your data after trimming?_
+
 Before trimming my data looked good (because of the pre-trimming) but after the trimming I got an even better result - at least for the reverse read. This will lead to good mapping and assembly.
 <img width="400" alt="Screenshot 2022-05-13 at 10 32 37" src="https://user-images.githubusercontent.com/98101586/168244213-a51d6faf-4114-4827-89b5-b962b435b736.png">
 <img width="400" alt="Screenshot 2022-05-13 at 10 33 10" src="https://user-images.githubusercontent.com/98101586/168244317-2999d281-4c1d-45f1-9e10-2b5ac5592254.png">
 
 Before vs After trimming (reverse read)
-
 
 _What do the LEADING, TRAILING and SLIDINGWINDOW options do?_
 
@@ -53,11 +54,12 @@ _What information can you get from the plots and reports given by the assembler 
 From Canu: The information I can get from the plots and reports given are histogram of read lengths, k-mers in the raw and corrected reads, summary of corrected data, summary of overlaps, summary of contain lengths and more. For example: in the output file named "efaecium.contigs.layout.tigInfo" I have gotten information about the contigs, coverage, number of reads and other metadata (4).
 
 _What intermediate steps generate informative output about the assembly?_
+
 One example of an intermediate step that generate informative output about the assembly is the trimming step. The assembly also correct reads and can determine if a read is too short to be corrected etc.
 
 _How many contigs do you expect? How many do you obtain?_
 
-From the article we can see (in the Results) that we expected to find 6 plasmid (total length 2,765,010 nt), so in total 7 contigs. Instead I obtained 8 contigs (total length 3,149,645). From this we can conclude that the assembly was 
+From the article we can see (in the Results) that we expected to find 6 plasmid (total length 2,765,010 nt), so in total 7 contigs. Instead I obtained 8 contigs (total length 3,149,645). From this we can conclude that the assembly was successful.
 
 _What is the difference between a ‘contig’ and a ‘unitig’?_
 
@@ -72,11 +74,12 @@ _What are the k-mers? What k-mer(s) should you use? What are the problems and be
 A k-mer are a substring of a sequence of the length k and are used to match unitigs and contigs. A shorter k-mer length increases computation time but makes the coverage higher while a longer length decreases computation time but makes coverage lower. Having a too short k-mer can also lead to bad specificity and mapping to the wrong place. Whilst a too long k-mer will lead to too much gaps (6). A lot of tools sets the k-mer value to 31 since this can be translated into 65 bit systems which should be specific enough for the bacterial genome being worked with in this analysis.
 
 _Some assemblers can include a read-correction step before doing the assembly. What is this step doing?_
+
 The read-corrector step is, in Canu, a step where the software do a correction of the read before starting the assembly. It corrects and trims overlaps that are wrong and then correct the full sequences. All so that the assembly will become as good as possible. 
 
 _How different do different assemblers perform for the same data?_
 
-In this project I have only worked with PacBio for the Canu software. Using different assemblers could lead to different results since different assemblers uses different algorithms. The intermediate steps, such as the read-corrector step in Canu, is also different between the algorithms. Using different assemblies usually give almost the same answer.
+In this project I have only worked with PacBio for the Canu software. Using different assemblers could lead to different results since different assemblers uses different algorithms. The intermediate steps, such as the read-corrector step in Canu, is also different between the algorithms. Using different assemblies usually give almost the same answer. An extra assembly using the Illumina reads with Spades was also done.
 
 _Can you see any other letter apart from AGTC in your assembly? If so, what are those?_
 
@@ -84,6 +87,8 @@ No I can't.
 
 ### Quast/MUMmerplot
 _What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)_
+
+N50, N90, etc. are quality measures of a set of contig or scaffold lengths. N50 means 50% coverage and N90 means 90% coverage. By this means that if contigs of a certain length or longer is used, these in the end will sum up 50% of the bases in the assembly. These measures are then used to estimate the quality of the assembly. 
 
 _How does your assembly compare with the reference assembly? What can have caused the differences?_
 
