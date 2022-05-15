@@ -101,9 +101,15 @@ _When running metaQuast for a metagenome, it may happen that very few contigs ma
 ### Prokka
 _What types of features are detected by the software? Which ones are more reliable a priori?_
 
+The features detected by the software are coding sequences, such as rRNA, tRNA and rmRNA. These can either have a function or be annotated as hypothetical proteins. The more reliable a priori is the annotated coding sequence with a function. The ones that are less reliable are the one annotated as hypothetical since we have not established a function for these - so it is just a possible coding sequence, we do not know more.
+
 _How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?_
 
+In the output from Prokka I can see that I find 3215 coding sequences (CDS) and in the article it is 3095 coding sequences in the genome. This means that we basically find the same amount of CDS which is really good.
+
 _Why is it more difficult to do the functional annotation in eukaryotic genomes?_
+
+
 
 _How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?_
 
