@@ -92,12 +92,11 @@ N50, N90, etc. are quality measures of a set of contig or scaffold lengths. N50 
 
 _How does your assembly compare with the reference assembly? What can have caused the differences?_
 
-Skriv om mummer. 
-Verktyg/data artikel
+One of the assembly evaluations I used was MUMmer. This software produces a dot plot that compares the assembly to a reference genome. What we can see in the plot (see plot in 'Report') is that the assembly do not align perfectly to the reference genome. A more detailed description can be found in the Report. The other assembly evaluation I used is Quast. My assembly is 3153598 basepairs while the reference assembly is 2919198 basepairs (taken from report.txt from Quast). In the article they do an assembly on PacBio reads, just as I do, but then they also use Illumina and Nanaopore reads to close gaps in the assembly. This means that their assembly is more reliable. For improving my own assembly I could've done something like them. In the article there are also other softwares used than I have chosen to work with, such as: Celera. 
 
 _Why do you think your assembly is better/worse than the public one?_
 
-Längd med contigs 
+I think that my assembly is worse than the articles assembly because of that they have worked with several assembly softwares which have increased their quality. That my assembly is longer can be due to 1) more information being added over the years, 2) my alignment could have included contigs wrongly. 
 
 ### Prokka
 _What types of features are detected by the software? Which ones are more reliable a priori?_
