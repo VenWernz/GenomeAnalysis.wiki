@@ -99,7 +99,7 @@ As we can see in the table over up- and down regulated genes these three are fou
 ```
 Artemis Comparison Tool (ACT)
 ```
-<img width="800" alt="Screenshot 2022-05-16 at 10 38 44" src="https://user-images.githubusercontent.com/98101586/168553091-b2d2c106-ea2d-4f0a-b642-3c1e68f84a02.png">
+<img width="900" alt="Screenshot 2022-05-16 at 10 38 44" src="https://user-images.githubusercontent.com/98101586/168553091-b2d2c106-ea2d-4f0a-b642-3c1e68f84a02.png">
 
 # References
 1. MUMmer. https://mummer4.github.io/tutorial/tutorial.html.
