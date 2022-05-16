@@ -122,6 +122,8 @@ The results obtained from two different structural annotation softwares are not 
 ### Blastn
 _How relevant is the output format that you choose?_
 
+The output format I choose is 
+
 _How do the resulting hits vary when you change the minimum e-value?_
 
 _How is the alignment score calculated?_
