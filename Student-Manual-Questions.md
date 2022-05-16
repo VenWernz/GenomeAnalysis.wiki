@@ -166,10 +166,11 @@ The percentage of reads that map to genes can then be calculated by taking (1-(n
 
 _How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?_
 
-Percentage of reads that do not map in BH is: 3.10%, 3.01% and 3.12%. Percentage of reads that do not map in Serum is: 16.58%, 16.81% and 15.10%. 
-Assembly - kunnat bli fel här, kan vara anledning
+Percentage of reads that do not map in BH is: 3.10%, 3.01% and 3.12%. Percentage of reads that do not map in Serum is: 16.58%, 16.81% and 15.10%. One reason for this could be that my assembly is done wrongly or that something has happened during it. Could also be due to that it is regulatory RNAs that has been detected in the assembly. Can also be that the RNA is mapped wrongly. In my analysis I am working with PacBio reads (long read sequencing) and this technique have a ~15% error rate, so it can be this we are seeing as well.
 
 _What do you interpret from your read coverage differences across the genome?_
+
+Differences in read coverage across the genome can be due to genome size, sequencing technology used, what assembler you choose etc. To see a bit more into the different conditions we can run the following command in the terminal ```samtools depth -o <filename>.tsv```. 
 
 _Do you see big differences between replicates?_
 
