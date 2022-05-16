@@ -109,7 +109,7 @@ In the output from Prokka I can see that I find 3215 coding sequences (CDS) and 
 
 _Why is it more difficult to do the functional annotation in eukaryotic genomes?_
 
-
+It is more difficult to do the functional annotation in the eukaryotic genomes since one single origin of replication (ORI) can produce several different proteins because of that the proteins can be spliced in different ways. Because of this it can be good to verify the annotated genes with RNA and protein data. Since the genome contains introns and exons the genes are few and far between. The splicing means that in the genetic code the genes are, in other words, interrupted by introns. All of this leads to a lower accuracy than for prokaryotic genomes.  
 
 _How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?_
 
