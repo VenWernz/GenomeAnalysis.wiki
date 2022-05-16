@@ -113,7 +113,7 @@ It is more difficult to do the functional annotation in the eukaryotic genomes s
 
 _How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?_
 
-By using the command ```grep 'hypothetical protein' PROKKA_04052022.faa | wc -l ``` I get that I have 1361 genes that are annotated as 'hypothetical proteins'. 
+By using the command ```grep 'hypothetical protein' PROKKA_04052022.faa | wc -l``` I get that I have 1361 genes that are annotated as 'hypothetical proteins'. 
 
 _How can you evaluate the quality of the obtained functional annotation?_
 
