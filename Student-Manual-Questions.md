@@ -170,22 +170,21 @@ Percentage of reads that do not map in BH is: 3.10%, 3.01% and 3.12%. Percentage
 
 _What do you interpret from your read coverage differences across the genome?_
 
-Differences in read coverage across the genome can be due to genome size, sequencing technology used, what assembler you choose etc. To see a bit more into the different conditions we can run the following command in the terminal ```samtools depth -o <filename>.tsv <filename>.bam```. 
+Differences in read coverage across the genome can be due to genome size, sequencing technology used, what assembler you choose etc. To see a bit more into the different conditions we can run the following command in the terminal ```samtools depth -o <filename>.tsv <filename>.bam```. Then I plotted against the first 100 000 positions in the genome by using the script ```16_Plot_Read_Coverage.r```.
+
+![image](https://user-images.githubusercontent.com/98101586/168607036-6aa3a044-9c69-4e30-9092-92f32b2d65ec.png)
+![image](https://user-images.githubusercontent.com/98101586/168607142-7cc54022-eb94-41db-9005-eb3905ab6fda.png)
+
+What we can see in the plots are that there are a lot of read coverage variety along the genome. One reason for it varying so much, both within and between replicated, could be that the genes can be expressed in different amounts at different positions. At one position it might be needed that one certain protein is always expressed and then the read coverage here will be higher.  
 
 _Do you see big differences between replicates?_
+
+From the previous questions about read coverage we can see that the replicates are very alike each other (their different percentages). This indicates that there should not be a bigger difference between the replicates.
 
 ### SAMtools
 _What is the structure of a SAM file, and how does it relate to a BAM file?_
 
-_What is the structure of vcf and bcf files?_
-
-_How many SNPs and INDELs do you get?_
-
-_How is the quality of those variants?_
-
-_What is the difference between the variant quality, the mapping quality and the fastq quality?_
-
-_How are these variantes distributed along the genome?_
+A SAM file is a text-based format and means Sequence Alignment Map. The file contains the aligned reads and then a consensus contig. The various sequences in the file are mapped against reference sequences. The file contains a header and an alignment section. The alignment section contains 11 mandatory fields. Relates to a BAM file since BAM contains the exact same information but in a binary form (machine readable). 
 
 ### HTSeq
 _What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?_
@@ -193,10 +192,21 @@ _What is the distribution of the counts per gene? Are most genes expressed? How 
 _In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?_
 
 ### DEseq2
+_If your expression results differ from those in the published article, why could it be?_
+
+_How do the different samples and replicates cluster together?_
+
+_What effect and implications has the p-value selection in the expression results?_
+
+_What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?_
 
 _Do you need a normalization step? What would you normalize against? Does DESeq do it?_
 
 Yes I could need a normalisation step since I'm working with three biological replicates that can have different read counts.
+
+_What would you do to increase the statistical power of your expression analysis?_
+
+_In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data?_
 
 **References**
 1. Course material, Lecture "Sequencing technologies - Output, quality etc.", 2022-03-24
