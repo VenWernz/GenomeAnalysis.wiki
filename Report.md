@@ -95,9 +95,11 @@ From the article: "The purine metabolism genes purL, purH, purD, which were foun
 As we can see in the table over up- and down regulated genes these three are found among the most upregulated genes among with other purine metabolism genes. This means that the analysis have been successful. 
 
 # Visualisation of the genomes
+
 ```
 Artemis Comparison Tool (ACT)
 ```
+<img width="800" alt="Screenshot 2022-05-16 at 10 38 44" src="https://user-images.githubusercontent.com/98101586/168553091-b2d2c106-ea2d-4f0a-b642-3c1e68f84a02.png">
 
 # References
 1. MUMmer. https://mummer4.github.io/tutorial/tutorial.html.
