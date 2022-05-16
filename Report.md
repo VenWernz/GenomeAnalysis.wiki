@@ -35,6 +35,8 @@ Extra analysis: Spades - "11_Spades.sh"
 ```
 Quast - "04_Quast.sh"
 ```
+<img width="300" alt="Screenshot 2022-05-16 at 10 27 42" src="https://user-images.githubusercontent.com/98101586/168551109-d27d428b-e10a-47a0-8745-550862bd17e3.png">
+
 
 ```
 Extra analysis: Mummer - "12_Mummer.sh" + "16_Mummer_Illumina.sh"
@@ -44,6 +46,12 @@ Extra analysis: Mummer - "12_Mummer.sh" + "16_Mummer_Illumina.sh"
 
 ### Mummer - PacBio
 <img width="600" alt="Screenshot 2022-05-11 at 15 47 16" src="https://user-images.githubusercontent.com/98101586/167865151-2b897b86-6176-4112-af14-34fb9eefa991.png">
+
+Red dots corresponds to the forward strand and the blue dots corresponds to the reverse strand. From MUMmer website I find that "A line of dots with slope == 1 represents an undisturbed segment of conservation between the two sequences, while a line of slope == -1 represents an inverted segment of conservation between the two sequences." (1).
+
+Forward - matchat bra
+Reverse - more inversions. Aeembly rätt sekvens men inverterad. 
+
 
 # Annotation
 ```
@@ -94,3 +102,6 @@ As we can see in the table over up- and down regulated genes these three are fou
 ```
 Artemis Comparison Tool (ACT)
 ```
+
+# References
+1. MUMmer. https://mummer4.github.io/tutorial/tutorial.html.
