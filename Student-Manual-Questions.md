@@ -189,6 +189,9 @@ A SAM file is a text-based format and means Sequence Alignment Map. The file con
 ### HTSeq
 _What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?_
 
+Plot of distribution of the counts per gene in the different conditions was made by using the script ```15_Plot_Htseq.r```. 
+![image](https://user-images.githubusercontent.com/98101586/168613180-bf9ab523-1f4d-465d-b339-19ce977a7885.png)
+
 _In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?_
 
 ### DEseq2
