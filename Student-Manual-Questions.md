@@ -122,16 +122,24 @@ The results obtained from two different structural annotation softwares are not 
 ### Blastn
 _How relevant is the output format that you choose?_
 
-The output format I choose is 
+The output format I choose is valuable since it depends on the output how I can visualise the BLAST files - one output could be easier to read than another. Otherwise it can be hard to figure out the homology and syntheny between the genomes.
 
 _How do the resulting hits vary when you change the minimum e-value?_
 
+The lower the e-value, the better the results, the fewer results displayed. The e-value is the expected value and is the number of hits one can expect to see by chance in the selected database. Therefore a larger e-value will give us more hits and a lower e-value will give us less. 
+
 _How is the alignment score calculated?_
+
+The alignments score is calculated by a substitution matrix, i.e. PAM/BLOSUM. The calculation gives different scores depending on if it find a gap/mismatch/match. A score is signed to each base and the sum of the whole sequence results in the alignment score. 
 
 _How important is the number of threads when you blast against a database, or against a particular sequence?_
 
+The number of threads used when you blast against a database/sequence is important in considering the computational time. The exception is when there is only one sequence compared to another - then it do not matter if we have one core or several. Otherwise it is a good idea to use multithreading when doing a blast. 
+
 ### BWA
 _What percentage of your reads map back to your contigs? Why do you think that is?_
+
+
 
 _What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?_
 
