@@ -47,11 +47,7 @@ Extra analysis: Mummer - "12_Mummer.sh" + "16_Mummer_Illumina.sh"
 ### Mummer - PacBio
 <img width="600" alt="Screenshot 2022-05-11 at 15 47 16" src="https://user-images.githubusercontent.com/98101586/167865151-2b897b86-6176-4112-af14-34fb9eefa991.png">
 
-Red dots corresponds to the forward strand and the blue dots corresponds to the reverse strand. From MUMmer website I find that "A line of dots with slope == 1 represents an undisturbed segment of conservation between the two sequences, while a line of slope == -1 represents an inverted segment of conservation between the two sequences." (1).
-
-Forward - matchat bra
-Reverse - more inversions. Aeembly rätt sekvens men inverterad. 
-
+Red dots corresponds to the forward strand and the blue dots corresponds to the reverse strand. From MUMmer website I find that "A line of dots with slope == 1 represents an undisturbed segment of conservation between the two sequences, while a line of slope == -1 represents an inverted segment of conservation between the two sequences." (1). From this we can conclude that we for the PacBio reads have a good match in the forward strand in the middle of the coding sequence and that there are inversions in the reverse strand in the end and beginning of the coding sequence. For the reverse strand where there are more inversions we can see that the assembly has detected the right sequence but that this sequence is inverted.
 
 # Annotation
 ```
