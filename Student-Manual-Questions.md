@@ -92,6 +92,7 @@ N50, N90, etc. are quality measures of a set of contig or scaffold lengths. N50 
 
 _How does your assembly compare with the reference assembly? What can have caused the differences?_
 
+
 _Why do you think your assembly is better/worse than the public one?_
 
 ### Prokka
@@ -145,11 +146,25 @@ The reason to that the percentage is not 100% could be due to that my assembly d
 
 _What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?_
 
-
+For mRNA reads to not be mapped properly it could be that the reads get mapped back to the already assembled chromosome. This differ between the prokaryotic and eukaryotic projects since the eukaryotes have introns and exons. There could, for example, be a mRNA where the splicing have gone wrong and there are still parts of an intron left leading to issues with the mapping. For this reason it is easier to map prokaryotic genome. 
 
 _What percentage of reads map to genes?_
+By running the command ```samtools stats <filename.bam>``` I can retrieve the total number of reads per replica: 
+In BH these were - 27513752, 27395308, 24827942
+In Serum there were - 24827942, 26141126, 29385498
+
+Number of genes not mapping to genes (retrieved from HtSeq):
+
+BH - 854382, 824896, 775952 genes
+
+Serum - 4116593, 4395276, 4437803 genes
+
+The percentage of reads that map to genes can then be calculated by taking (1-(number of genes not mapping to genes/total number of reads per replica). For the three BH replicas this is: 96.90%, 96.99% and 96.88%. For the three Serum replicas this is: 83.42%, 83.19% and 84.90%. What we can see from this is that there are less genes mapping to genes in the Serum than in the BH.
 
 _How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?_
+
+Percentage of reads that do not map in BH is: 3.10%, 3.01% and 3.12%. Percentage of reads that do not map in Serum is: 16.58%, 16.81% and 15.10%. 
+Assembly - kunnat bli fel här, kan vara anledning
 
 _What do you interpret from your read coverage differences across the genome?_
 
