@@ -141,9 +141,11 @@ _What percentage of your reads map back to your contigs? Why do you think that i
 
 By running the command ```samtools flagstat <filename.bam>``` I can retrieve the percentage of reads mapping back to the contigs. For the bacteria living in BH I got these percentages for the three replicates: 98.66%, 98.73% and 98.71%. In total this adds up to 98.70% mapping back to the contigs. For the bacteria living in the serum I get these percentages for the three replicates: 98.40%, 98.51% and 98.44%. In total this adds up to 98.45% mapping back to the contigs. 
 
-The reason to that the percentage is not 100% could be that 
+The reason to that the percentage is not 100% could be due to that my assembly did not turn out that good for the plasmids. Therefore these did not get mapped and the percentage might be a bit lower. Another thing that could affect the results is the   proportion of expression of genes. A low percentage could come from if there are a few, but highly expressed, genes that are not being mapped.
 
 _What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?_
+
+
 
 _What percentage of reads map to genes?_
 
