@@ -170,7 +170,7 @@ Percentage of reads that do not map in BH is: 3.10%, 3.01% and 3.12%. Percentage
 
 _What do you interpret from your read coverage differences across the genome?_
 
-Differences in read coverage across the genome can be due to genome size, sequencing technology used, what assembler you choose etc. To see a bit more into the different conditions we can run the following command in the terminal ```samtools depth -o <filename>.tsv```. 
+Differences in read coverage across the genome can be due to genome size, sequencing technology used, what assembler you choose etc. To see a bit more into the different conditions we can run the following command in the terminal ```samtools depth -o <filename>.tsv <filename>.bam```. 
 
 _Do you see big differences between replicates?_
 
