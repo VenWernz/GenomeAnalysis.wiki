@@ -139,7 +139,9 @@ The number of threads used when you blast against a database/sequence is importa
 ### BWA
 _What percentage of your reads map back to your contigs? Why do you think that is?_
 
+By running the command ```samtools flagstat <filename.bam>``` I can retrieve the percentage of reads mapping back to the contigs. For the bacteria living in BH I got these percentages for the three replicates: 98.66%, 98.73% and 98.71%. In total this adds up to 98.70% mapping back to the contigs. For the bacteria living in the serum I get these percentages for the three replicates: 98.40%, 98.51% and 98.44%. In total this adds up to 98.45% mapping back to the contigs. 
 
+The reason to that the percentage is not 100% could be that 
 
 _What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?_
 
