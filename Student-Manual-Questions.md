@@ -220,7 +220,7 @@ Yes I could need a normalisation step since I'm working with three biological re
 
 _What would you do to increase the statistical power of your expression analysis?_
 
-To increase the statistical power of my expression analysis I could increase sample size
+To increase the statistical power of my expression analysis I could increase the sample size, set a lower p-value, adding gene length to my normalisation step etc.
 
 **References**
 1. Course material, Lecture "Sequencing technologies - Output, quality etc.", 2022-03-24
