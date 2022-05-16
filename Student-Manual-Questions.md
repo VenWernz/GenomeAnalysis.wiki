@@ -92,8 +92,12 @@ N50, N90, etc. are quality measures of a set of contig or scaffold lengths. N50 
 
 _How does your assembly compare with the reference assembly? What can have caused the differences?_
 
+Skriv om mummer. 
+Verktyg/data artikel
 
 _Why do you think your assembly is better/worse than the public one?_
+
+Längd med contigs 
 
 ### Prokka
 _What types of features are detected by the software? Which ones are more reliable a priori?_
