@@ -190,26 +190,37 @@ A SAM file is a text-based format and means Sequence Alignment Map. The file con
 _What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?_
 
 Plot of distribution of the counts per gene in the different conditions was made by using the script ```15_Plot_Htseq.r```. 
+
 ![image](https://user-images.githubusercontent.com/98101586/168613180-bf9ab523-1f4d-465d-b339-19ce977a7885.png)
 
-_In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?_
+If a gene have a higher count that indicates that the gene are highly expressed. How many counts that would indicate that a gene is expressed can vary between species. Even if a count is higher than 0 it does not indicate that a gene expressed. For a gene to be expressed it must be over zero and if it is only a few counts it could be wrong. For example there could be wrongly mapped genes.
+
+What is interesting to look at here is how the counts differs between the conditions. It seems like there are a lot more genes that are expressed in the BH than in the Serum condition. 
 
 ### DEseq2
 _If your expression results differ from those in the published article, why could it be?_
 
+My expression results do not differ from those in the published article, we both find the pur-cluster to be the most upregulated one. 
+
 _How do the different samples and replicates cluster together?_
+
+Looking at the distribution of counts for the different conditions one can see that it seems like the dots come in triplicates. This indicates that the replicates seem to correspond to each other nicely. If you compare between the conditions you can on the other hand see a bigger difference. This indicated on a difference in expression in the different conditions. 
 
 _What effect and implications has the p-value selection in the expression results?_
 
+The p-value is the probability of obtaining the observed result by chance, a smaller p-value means stronger evidence for the expression result being true. Setting a smaller p-value threshold for the expression will therefor lead to that the number of hits decreases and hopefully the wrong values will be sorted out.
+
 _What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?_
+
+The q-value is the proportion of false positives, the false discovery rate (FDR). In genomics there are usually a large amount of samples that are being processed and this can lead to the FDR propagating. If then only the p-value is being used you will not have a good control of the amount of false positives. This is why you need the q-value to adjust for this. To determine if the result is statistically significant and to improve the accuracy the q-value should be used within genomics - because of the large sample size. In genomics there are such a large amount of data and there can be a significant p-value just by chance and therefore we need the q-value to correct for this. This usage of p- and q-value can be found in ex. DESeq. 
 
 _Do you need a normalization step? What would you normalize against? Does DESeq do it?_
 
-Yes I could need a normalisation step since I'm working with three biological replicates that can have different read counts.
+Yes I could need a normalisation step since I'm working with three biological replicates that can have different read counts. Could for example normalise against these read counts. The DESeq normalises on several features, such as: sequencing depth and RNA composition. Another normalisation step that could be nice to add is  gene length.
 
 _What would you do to increase the statistical power of your expression analysis?_
 
-_In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data?_
+To increase the statistical power of my expression analysis I could increase sample size
 
 **References**
 1. Course material, Lecture "Sequencing technologies - Output, quality etc.", 2022-03-24
