@@ -94,10 +94,6 @@ _How does your assembly compare with the reference assembly? What can have cause
 
 _Why do you think your assembly is better/worse than the public one?_
 
-_When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes._
-* _Is this expected?_
-* _Does that mean your assembly is bad? Why?_
-
 ### Prokka
 _What types of features are detected by the software? Which ones are more reliable a priori?_
 
@@ -113,11 +109,15 @@ It is more difficult to do the functional annotation in the eukaryotic genomes s
 
 _How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?_
 
-By using the command ```grep 'hypothetical protein' PROKKA_04052022.faa | wc -l``` I get that I have 1361 genes that are annotated as 'hypothetical proteins'. 
+By using the command ```grep 'hypothetical protein' PROKKA_04052022.faa | wc -l``` I get that I have 1361 genes that are annotated as 'hypothetical proteins'. A protein get annotated as a 'hypothetical protein' when the database the coding sequence is getting matched against cannot find a related protein. One way of tackling this problem is to do genome wide studies of these proteins trying to find their function. Another way could be to improve the assembly by adding Illumina and Nanopore reads. This would most likely also lead to a better annotation.
 
 _How can you evaluate the quality of the obtained functional annotation?_
 
+The quality of the obtained functional annotation can be evaluated by for example compare with the curated reference sequence of this organism (on NCBI) and then visualise this in Artemis. The curated annotations are annotations that are manually controlled and therefore more reliable.
+
 _How comparable are the results obtained from two different structural annotation softwares?_
+
+The results obtained from two different structural annotation softwares are not that comparable since different softwares can choose to focus on different things. One software might think that a certain feature of the coding sequence is more important, says more for the annotation, then another software does. For example these features could be: start codons, stop codons, homology searches, GC content etc. In an ideal world one would take all features into consideration when making an annotation. 
 
 ### Blastn
 _How relevant is the output format that you choose?_
