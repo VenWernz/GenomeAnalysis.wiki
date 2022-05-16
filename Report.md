@@ -101,7 +101,7 @@ Artemis Comparison Tool (ACT)
 ```
 <img width="900" alt="Screenshot 2022-05-16 at 10 38 44" src="https://user-images.githubusercontent.com/98101586/168553091-b2d2c106-ea2d-4f0a-b642-3c1e68f84a02.png">
 
-Here we can see that we get the same result as we got in the output from Mummer, which is good. What we can see is that the forward strand have aligned good in the middle of the coding sequence and that the reverse strand have inversions in the start and end of the sequence.
+Here we can see that we get the same result as we got in the output from Mummer, which is good. What we can see is that the forward strand have aligned good in the middle of the coding sequence and that the reverse strand have inversions in the start and end of the sequence (where these dominate).
 
 # References
 1. MUMmer. https://mummer4.github.io/tutorial/tutorial.html.
