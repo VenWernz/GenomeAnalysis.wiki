@@ -109,13 +109,15 @@ From the article: "The purine metabolism genes purL, purH, purD, which were foun
 As we can see in the table over up- and down regulated genes these three are found among the most upregulated genes among with other purine metabolism genes. This means that the analysis have been successful. 
 
 # Visualisation of the genomes
-
 ```
 Artemis Comparison Tool (ACT)
 ```
 <img width="900" alt="Screenshot 2022-05-16 at 10 38 44" src="https://user-images.githubusercontent.com/98101586/168553091-b2d2c106-ea2d-4f0a-b642-3c1e68f84a02.png">
 
 Here we can see that we get the same result as we got in the output from Mummer, which is good. What we can see is that the forward strand have aligned good in the middle of the coding sequence and that the reverse strand have inversions in the start and end of the sequence (where these dominate).
+
+# Conclusion
+In the analysis in the paper they find that 27.8% of genes on the E. faecium genome were differentially expressed in the two conditions. In my analysis I find that there are 
 
 # References
 1. MUMmer. https://mummer4.github.io/tutorial/tutorial.html.
