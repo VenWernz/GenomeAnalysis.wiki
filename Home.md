@@ -1,1 +1,1 @@
-Welcome to the GenomeAnalysis wiki!
+This is my wiki for the coruse Genome Analysis on Uppsala university VT2022. I'm doing paper number 1 - "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum".
