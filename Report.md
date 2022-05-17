@@ -72,21 +72,17 @@ For annotating the canu assembly the software Prokka is used. Prokka identifies 
 Blastn - "06_Blast.sh"
 ```
 
-
-# Mapping
+# Mapping and post-mapping analyses
 ```
-BWA - "08_BWA.sh"
+BWA - "08_BWA_Samtools.sh"
 ```
-
-# Post-mapping analyses
-```
-SAMtools - "08_BWA.sh"
-```
+To align the RNA-Seq reads the software BWA was used. BWA is a software to map low-divergent sequences against a large reference genome. BWA-mem was used and have features such as long-read support and split alignment and is known for being fast and accurate (2). Firstly a index was created for BWA and then the alignment was done, followed by the use of samtools sort (in a pipeline) to convert the SAM file directly to a BAM file. This pipeline was run for the three replicates of bacteria in BH and the three replicates from bacteria in Serum.
 
 # Read counting
 ```
 HTSeq - "10_Htseq.sh"
 ```
+To count reads the software HtSeq was used. 
 
 # Expression analyses
 ```
@@ -95,7 +91,6 @@ DESeq2 - "13_Deseq.r"
 Volcano plot of up- and down regulated genes:
 
 <img width="450" alt="Screenshot 2022-05-11 at 15 49 45" src="https://user-images.githubusercontent.com/98101586/167865669-176f0bd0-3de2-4672-9c8e-17593c036320.png">
-
 
 ```
 Python script - "14_LogValues.py"
@@ -119,3 +114,4 @@ Here we can see that we get the same result as we got in the output from Mummer,
 
 # References
 1. MUMmer. https://mummer4.github.io/tutorial/tutorial.html.
+2. Burrows-Wheeler Aligner. http://bio-bwa.sourceforge.net.
