@@ -88,7 +88,7 @@ No I can't.
 ### Quast/MUMmerplot
 _What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)_
 
-N50, N90, etc. are quality measures of a set of contig or scaffold lengths. N50 means 50% coverage and N90 means 90% coverage. By this means that if contigs of a certain length or longer is used, these in the end will sum up 50% of the bases in the assembly. These measures are then used to estimate the quality of the assembly. 
+N50, N90, etc. are quality measures of a set of contig or scaffold lengths. N50 means 50% coverage and N90 means 90% coverage. By this means that if contigs of a certain length or longer is used, these in the end will sum up 50% of the bases in the assembly. These measures are then used to estimate the quality of the assembly. With other words - N90 is a quality measure of the length of the largest contig which covers at least 90% of the bases in the assembly. By having these measures we can get an estimate over how good out quality is by showing us information about the contigs. In my assembly, by looking at the Quast report, we can see that 88% of the assembly aligned to the reference (by looking at the N50 value). To summarise the quality of the assembly it is good to look at several measures, such as include the CG content, which is 37.77% in my assembly.
 
 _How does your assembly compare with the reference assembly? What can have caused the differences?_
 
@@ -96,7 +96,7 @@ One of the assembly evaluations I used was MUMmer. This software produces a dot 
 
 _Why do you think your assembly is better/worse than the public one?_
 
-I think that my assembly is worse than the articles assembly because of that they have worked with several assembly softwares which have increased their quality. That my assembly is longer can be due to 1) more information being added over the years, 2) my alignment could have included contigs wrongly. 
+I think that my assembly is worse than the articles assembly because of that they have worked with several assembly softwares which have increased their quality. That my assembly is longer can be due to 1) more information being added over the years, 2) my alignment could have included contigs wrongly. A public assembly have also gone through various quality checks to be accepted to publish. Therefore I do not doubt that the public one is better than mine.
 
 ### Prokka
 _What types of features are detected by the software? Which ones are more reliable a priori?_
