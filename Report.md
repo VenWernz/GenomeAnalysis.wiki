@@ -49,7 +49,7 @@ To evaluate the hybrid assembly done on the Illumina and Nanopore reads I adjust
 ```
 Extra analysis: Mummer - "11_Mummer.sh" + "12_Mummer_Illumina.sh"
 ```
-As an extra analysis I chose to also evaluate the Canu assembly and the Spades assembly with Mummer. 
+As an extra analysis I chose to also evaluate the Canu assembly and the Spades assembly with Mummer. The output I get from this is a dot-plot that compares the assembly with the reference genome.
 
 ### Mummer - PacBio (from Canu)
 <img width="600" alt="Screenshot 2022-05-11 at 15 47 16" src="https://user-images.githubusercontent.com/98101586/167865151-2b897b86-6176-4112-af14-34fb9eefa991.png">
@@ -59,15 +59,19 @@ Red dots corresponds to the forward strand and the blue dots corresponds to the 
 ### Mummer - Illumina (from Spades)
 <img width="600" alt="Screenshot 2022-05-11 at 15 46 48" src="https://user-images.githubusercontent.com/98101586/167865063-985bc7cf-7cbc-47c3-9bd9-9c3e62985fd0.png">
 
+What we can se is this dot plot corresponds to what we see in the Quast report - a not so good assembly. It looks like we have very little alignment and that the majority of the aligned sections are inverted reads on the reverse read.
+
 # Annotation
 ```
 Prokka - "05_Prokka.sh"
 ```
+For annotating the canu assembly the software Prokka is used. Prokka identifies features of interest in the genomic DNA sequences and label them with useful information. From our report from Prokka we can see that the software finds 3126 coding sequences (CDS), 18 rRNAs, 79 tRNAs, 1 tmRNAs and 9 contigs.
 
 # Homology search
 ```
 Blastn - "06_Blast.sh"
 ```
+
 
 # Mapping
 ```
