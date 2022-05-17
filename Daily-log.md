@@ -33,3 +33,9 @@ Finished my python script "14_LogValues.py" that now creates a csv file with the
 
 ### 2022-MAY-12
 Started answering questions from the Student Manual and also uploading all of my completed script to GitHub.
+
+### 2022-MAY-16
+Continued answering questions from the Student Manual, created the script "16_Plot_Read_Coverage.r" to nicely display one of the questions. 
+
+### 2022-MAY-17 
+Finished up the questions and started conclude things in the Report. 
