@@ -32,19 +32,23 @@ For the genome assembly long read sequencing (PacBio) was used. Therefore the so
 ```
 Extra analysis: Spades - "11_Spades.sh"
 ```
-As an extra analysis Spades was run to hybrid assemble the Illumina reads trimmed and quality checked with Trimmomatic and FastQC with Oxford Nanopore reads provided from the article folder. Spades is intended for smaller genomes, such as the bacterial genome I'm working with. It is not meant to be used for mammalian size genomes. 
+As an extra analysis Spades was run to hybrid assemble the Illumina reads trimmed and quality checked with Trimmomatic and FastQC with Oxford Nanopore reads provided from the article folder. Spades is intended for smaller genomes, such as the bacterial genome I'm working with. It is not meant to be used for mammalian size genomes. The software automatically reads and correct errors before starting the assembly of the genome.
 
 # Assembly evaluation 
 ```
-Quast - "04_Quast.sh"
+Quast - "04_Quast.sh" + "17_Quast_Illumina.sh"
 ```
-To evaluate our assembly done with Canu I chose to work with the software Quast. From Quast I get assembly statistics, such as the N50 statistics and the GC value, when comparing to a reference genome. The reference genomes FASTA sequence was retrieved from NCBI by taking the top hit when searching for the bacterium in the article (E.faecium). From the report from Quast we can see that 98% of the genome managed to be aligned to the reference genome. We can also see that the N50 value is 2775628, indicating that our contigs are very long. Both of these things tells me that the assembly was good.
+To evaluate our assembly done with Canu I chose to work with the software Quast. From Quast I get assembly statistics, such as the N50 statistics and the GC value, when comparing to a reference genome. The reference genomes FASTA sequence was retrieved from NCBI by taking the top hit when searching for the bacterium in the article (E.faecium). From the report from Quast we can see that 98% of the genome managed to be aligned to the reference genome. We can also see that the N50 value is 2775628, indicating that our contigs are very long. Both of these things tells me that the assembly was good and that I can proceed with the analysis. 
 <img width="300" alt="Screenshot 2022-05-16 at 10 27 42" src="https://user-images.githubusercontent.com/98101586/168551109-d27d428b-e10a-47a0-8745-550862bd17e3.png">
 
+To evaluate the hybrid assembly done on the Illumina and Nanopore reads I adjusted the previous Quast script and created one for the Spades result. The result I got from this were:
+<img width="300" alt="Screenshot 2022-05-17 at 10 36 55" src="https://user-images.githubusercontent.com/98101586/168768134-810f00c6-582b-4ba5-a220-0b832d7a0c35.png">
 
 ```
 Extra analysis: Mummer - "12_Mummer.sh" + "16_Mummer_Illumina.sh"
 ```
+As an extra analysis I chose to also evaluate the Canu assembly with Mummer. 
+
 ### Mummer - Illumina 
 <img width="600" alt="Screenshot 2022-05-11 at 15 46 48" src="https://user-images.githubusercontent.com/98101586/167865063-985bc7cf-7cbc-47c3-9bd9-9c3e62985fd0.png">
 
