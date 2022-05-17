@@ -82,12 +82,15 @@ To align the RNA-Seq reads the software BWA was used. BWA is a software to map l
 ```
 HTSeq - "10_Htseq.sh"
 ```
-To count reads the software HtSeq was used. 
+To count reads the software HtSeq was used. First a samtools index was created and then all the output files for the two conditions from the BWA script was used. Then the counts were plotted with the script ```15_Plot_Htseq.r```. All the triplicates for each condition were plotted. In pink we see the counts for BH and in red we see the counts for the serum.
+
+![image](https://user-images.githubusercontent.com/98101586/168778459-77df053d-aa60-4d9c-99b4-271ae277c7d9.png)
 
 # Expression analyses
 ```
 DESeq2 - "13_Deseq.r"
 ```
+
 Volcano plot of up- and down regulated genes:
 
 <img width="450" alt="Screenshot 2022-05-11 at 15 49 45" src="https://user-images.githubusercontent.com/98101586/167865669-176f0bd0-3de2-4672-9c8e-17593c036320.png">
