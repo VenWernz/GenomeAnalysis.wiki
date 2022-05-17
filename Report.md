@@ -27,15 +27,18 @@ _Reversed read before and after trimming_
 ```
 Canu - "01_Canu.sh"
 ```
+For the genome assembly long read sequencing (PacBio) was used. Therefore the software chosen for this was Canu. Canu is used to assemble long reads from PacBio or Oxford Nanopore, which have higher error rates than for example short read sequencing. 
 
 ```
 Extra analysis: Spades - "11_Spades.sh"
 ```
+As an extra analysis Spades was run to hybrid assemble the Illumina reads trimmed and quality checked with Trimmomatic and FastQC with Oxford Nanopore reads provided from the article folder. Spades is intended for smaller genomes, such as the bacterial genome I'm working with. It is not meant to be used for mammalian size genomes. 
 
 # Assembly evaluation 
 ```
 Quast - "04_Quast.sh"
 ```
+To evaluate our assembly done with Canu I chose to work with the software Quast. From Quast I get assembly statistics, such as the N50 statistics and the GC value, when comparing to a reference genome. The reference genomes FASTA sequence was retrieved from NCBI by taking the top hit when searching for the bacterium in the article (E.faecium). From the report from Quast we can see that 98% of the genome managed to be aligned to the reference genome. We can also see that the N50 value is 2775628, indicating that our contigs are very long. Both of these things tells me that the assembly was good.
 <img width="300" alt="Screenshot 2022-05-16 at 10 27 42" src="https://user-images.githubusercontent.com/98101586/168551109-d27d428b-e10a-47a0-8745-550862bd17e3.png">
 
 
