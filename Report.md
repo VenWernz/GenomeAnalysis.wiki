@@ -19,9 +19,9 @@ But then when I looked more closely at my reads before the trim I can see that t
 
 What I want to do is to trim at the end of the read and to do this I will use: TRAILING. Looking at the graphs from the FastQC I can see that to remove the bases from the red area in "Per base sequence quality" I can set the TRAILING value to 20. By doing this the forward read will not be trimmed (since all values are already above 20) and the reversed read will be trimmed above the red area (as mentioned before). This will give me a good trim. After reading the manual more closely I realised that TRAILING "Cut bases off the end of a read, if below a threshold quality". The settings that worked for me was ```TRAILING:36 LEADING:36 ```.
 
-<img width="500" alt="Screenshot 2022-04-08 at 14 29 26" src="https://user-images.githubusercontent.com/98101586/162435706-c5737bdc-53b9-43be-b353-bde8881f3eea.png">
+<img width="810" alt="Screenshot 2022-05-17 at 09 50 26" src="https://user-images.githubusercontent.com/98101586/168758480-6d93394e-5716-4adf-9ef1-47aa852264fb.png">
 
-_Reversed read before trimming_
+_Reversed read before and after trimming_
 
 # Genome and Metagenome Assembly (DNA)
 ```
