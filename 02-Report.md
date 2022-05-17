@@ -119,6 +119,8 @@ Here we can see that we get the same result as we got in the output from Mummer,
 # Conclusion
 In the analysis in the paper they find that 27.8% of genes on the E. faecium genome were differentially expressed in the two conditions. In my analysis I find that there are 
 
+This research is, in my opinion, very important and with this analysis you could continue with working on blocking the upregulated genes that have been found since these must be important for the function of the bacteria. I think that it has worked well reproducing the steps that they did in the article and that you've had a larger understanding of what you can actually do with bioinformatics. It is very interesting that the genes that are found by the analysis can be used to serve as targets for the development of novel anti-infectives for the treatment of E. faecium bloodstream infections.
+
 # References
 1. MUMmer. https://mummer4.github.io/tutorial/tutorial.html.
 2. Burrows-Wheeler Aligner. http://bio-bwa.sourceforge.net.
