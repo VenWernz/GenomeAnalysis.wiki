@@ -67,10 +67,11 @@ Prokka - "05_Prokka.sh"
 ```
 For annotating the canu assembly the software Prokka is used. Prokka identifies features of interest in the genomic DNA sequences and label them with useful information. From our report from Prokka we can see that the software finds 3126 coding sequences (CDS), 18 rRNAs, 79 tRNAs, 1 tmRNAs and 9 contigs.
 
-# Homology search
+# Synteny search
 ```
 Blastn - "06_Blast.sh"
 ```
+kvalité 
 
 # Mapping and post-mapping analyses
 ```
