@@ -38,7 +38,7 @@ As an extra analysis Spades was run to hybrid assemble the Illumina reads trimme
 ```
 Quast - "04_Quast.sh" + "17_Quast_Illumina.sh"
 ```
-To evaluate our assembly done with Canu I chose to work with the software Quast. From Quast I get assembly statistics, such as the N50 statistics and the GC value, when comparing to a reference genome. The reference genomes FASTA sequence was retrieved from NCBI by taking the top hit when searching for the bacterium in the article (E.faecium). From the report from Quast we can see that 98% of the genome managed to be aligned to the reference genome. We can also see that the N50 value is 2775628, indicating that our contigs are very long. Both of these things tells me that the assembly was good and that I can proceed with the analysis.
+To evaluate our assembly done with Canu I chose to work with the software Quast. From Quast I get assembly statistics, such as the N50 statistics and the GC value, when comparing to a reference genome. The reference genomes FASTA sequence was retrieved from NCBI by searching for the bacterium from the article (E.faecium) and taking the top hit from by close related species. From the report from Quast we can see that 98% of the genome managed to be aligned to the reference genome. We can also see that the N50 value is 2775628, indicating that our contigs are very long. Both of these things tells me that the assembly was good and that I can proceed with the analysis.
  
 <img width="300" alt="Screenshot 2022-05-16 at 10 27 42" src="https://user-images.githubusercontent.com/98101586/168551109-d27d428b-e10a-47a0-8745-550862bd17e3.png">
 
@@ -59,7 +59,7 @@ Red dots corresponds to the forward strand and the blue dots corresponds to the 
 ### Mummer - Illumina (from Spades)
 <img width="600" alt="Screenshot 2022-05-11 at 15 46 48" src="https://user-images.githubusercontent.com/98101586/167865063-985bc7cf-7cbc-47c3-9bd9-9c3e62985fd0.png">
 
-What we can se is this dot plot corresponds to what we see in the Quast report - a not so good assembly. It looks like we have very little alignment and that the majority of the aligned sections are inverted reads on the reverse read.
+What we can se is this dot plot corresponds to what we see in the Quast report - a not so good assembly. It looks like we have very little alignment and that the majority of the aligned sections are inverted reads on the reverse read. The reason for the assembly being worse than for the PacBio reads is that there are short read sequencing used here, the Illumina reads. These fragments are smaller and therefore we have so many more contigs. In this case we can see that it is much better to work with PacBio long reads than Illumina short reads.
 
 # Annotation
 ```
@@ -71,7 +71,7 @@ For annotating the canu assembly the software Prokka is used. Prokka identifies 
 ```
 Blastn - "06_Blast.sh"
 ```
-kvalité 
+Im also doing a synteny search where I compare my assembly to the one from the reference genome. This is an extra check for the quality. Blastn matches the assemblies and compare this - this is then visualised with ACT.
 
 # Mapping and post-mapping analyses
 ```
@@ -91,6 +91,7 @@ To count reads the software HtSeq was used. First a samtools index was created a
 ```
 DESeq2 - "13_Deseq.r"
 ```
+To do a differential expression analysis I used the software DESeq2. From this a volcano plots was created where I could see the amount of up- and down regulated genes. To distinguish between the genes I created a python script to take out the gene name, gene information, log2 fold change, regulation information and locus tag.
 
 Volcano plot of up- and down regulated genes:
 
